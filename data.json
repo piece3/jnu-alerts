@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29 12:21",
+  "generated_at": "2026-11-30 02:13",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 171,
+  "total": 169,
   "sources": [
     {
       "key": "ece",
@@ -1870,20 +1870,6 @@
       "error": null,
       "items": [
         {
-          "title": "Build with Qwen: AutoRAG Hackathon 2026",
-          "url": "https://linkareer.com/activity/366777",
-          "date": "",
-          "pinned": false,
-          "author": "에이든",
-          "deadline": "2026-11-29",
-          "source": "linkareer",
-          "id": "edba8f2f0f",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-26",
-          "is_new": true
-        },
-        {
           "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회 공모전",
           "url": "https://linkareer.com/activity/362988",
           "date": "",
@@ -2049,26 +2035,12 @@
       "error": null,
       "items": [
         {
-          "title": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON 참가팀 모집",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112474",
-          "date": "",
-          "pinned": false,
-          "author": "(재)운당나눔재단, (재)울산창조경제혁신센터",
-          "deadline": "2026-11-29",
-          "source": "wevity",
-          "id": "dee52bdc05",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-20",
-          "is_new": false
-        },
-        {
           "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112236",
           "date": "",
           "pinned": false,
           "author": "대구광역시,대구창조경제혁신센터",
-          "deadline": "2026-11-30",
+          "deadline": "2026-12-01",
           "source": "wevity",
           "id": "84898d8a62",
           "category": "contest",
@@ -2082,13 +2054,13 @@
           "date": "",
           "pinned": false,
           "author": "대구광역시 남구청, 계명대학교 창업지원단",
-          "deadline": "2026-12-09",
+          "deadline": "2026-12-10",
           "source": "wevity",
           "id": "b41b510f28",
           "category": "contest",
           "hack": false,
           "first_seen": "2026-11-25",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
@@ -2096,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "국토안전관리원",
-          "deadline": "2026-12-10",
+          "deadline": "2026-12-11",
           "source": "wevity",
           "id": "f2d469e33b",
           "category": "contest",
@@ -2110,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-11",
+          "deadline": "2026-12-12",
           "source": "wevity",
           "id": "854d8a430a",
           "category": "contest",
@@ -2124,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-14",
+          "deadline": "2026-12-15",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2138,7 +2110,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2152,7 +2124,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2166,7 +2138,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2196,20 +2168,6 @@
       "error": null,
       "items": [
         {
-          "title": "STEM2Connect AI Hackathon — Beginner Friendly, Education, Web",
-          "url": "https://stem2connect-online-hackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "STEM2Connect",
-          "deadline": "2026-11-29",
-          "source": "devpost",
-          "id": "e101467911",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-10-27",
-          "is_new": false
-        },
-        {
           "title": "#BuildHybridAI 2026 — Machine Learning/AI, Mobile, Web",
           "url": "https://firebasehybridaihackathon.devpost.com/",
           "date": "",
@@ -2236,6 +2194,20 @@
           "hack": true,
           "first_seen": "2026-11-21",
           "is_new": false
+        },
+        {
+          "title": "Code for Change — Beginner Friendly, Open Ended, Social Good",
+          "url": "https://code-for-change-global.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "HackathonForEveryone",
+          "deadline": "2026-12-01",
+          "source": "devpost",
+          "id": "6ccf887868",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-11-30",
+          "is_new": true
         },
         {
           "title": "AI for Medicine: A Global Student Hackathon on the Future of Care — Beginner Friendly, Health, Machine Learning/AI",

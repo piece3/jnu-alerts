@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01 06:41",
+  "generated_at": "2026-12-01 20:17",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 166,
+  "total": 168,
   "sources": [
     {
       "key": "ece",
@@ -164,6 +164,20 @@
       "error": null,
       "items": [
         {
+          "title": "2027학년도 공과대학 수시모집 학생부종합전형 예비모임장소 안내도 공지",
+          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1062307/artclView.do",
+          "date": "2026-12-01",
+          "pinned": true,
+          "author": "박은정",
+          "source": "eng",
+          "id": "591625bead",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-01",
+          "is_new": true
+        },
+        {
           "title": "[석/박사] 2027년 상반기 해외(Imec) 인턴십 연수생 - 반도체 글로벌 첨단 팹 연계활용사업(~12/7)",
           "url": "https://eng.jnu.ac.kr/bbs/eng/993/1061744/artclView.do",
           "date": "2026-11-24",
@@ -287,20 +301,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-11-04",
-          "is_new": false
-        },
-        {
-          "title": "2026학년도 해외 파견 프로그램 개선을 위한 재학생 설문조사 안내",
-          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1059704/artclView.do",
-          "date": "2026-11-03",
-          "pinned": false,
-          "author": "김송희",
-          "source": "eng",
-          "id": "498825ce68",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-03",
           "is_new": false
         }
       ]
@@ -757,6 +757,20 @@
       "error": null,
       "items": [
         {
+          "title": "[학생필독] 26-2 소중마일리지 상시 점검",
+          "url": "https://sojoong.kr/notice/notice-board/?uid=1086&mod=document",
+          "date": "2026-12-01",
+          "pinned": true,
+          "author": "",
+          "source": "sojoong",
+          "id": "9f192739db",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-01",
+          "is_new": true
+        },
+        {
           "title": "[학생필독] 2026년 소프트웨어중심대학사업 2차(하반기) 소중마일리지 신청 안내 (~12.4.까지)",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1082&mod=document",
           "date": "2026-11-24",
@@ -867,20 +881,6 @@
           "deadline": null,
           "first_seen": "2026-10-16",
           "is_new": false
-        },
-        {
-          "title": "New",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1085&mod=document",
-          "date": "2026-11-30",
-          "pinned": false,
-          "author": "",
-          "source": "sojoong",
-          "id": "cd8b7d198d",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-01",
-          "is_new": true
         }
       ]
     },
@@ -1350,20 +1350,6 @@
           "is_new": false
         },
         {
-          "title": "[안내] 2026 기초창의설계 경진대회(2학기) 본선진출팀 공고",
-          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1062201/artclView.do",
-          "date": "2026-11-29",
-          "pinned": false,
-          "author": "공학교육혁신센터",
-          "source": "icee",
-          "id": "38a183ddf8",
-          "category": "contest",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-01",
-          "is_new": true
-        },
-        {
           "title": "[접수중] AI 바이브코딩 기반 앱·웹 개발 해커톤 캠프 참가자 모집",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1061934/artclView.do",
           "date": "2026-11-25",
@@ -1487,6 +1473,20 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-09-08",
+          "is_new": false
+        },
+        {
+          "title": "[안내] 2026 Capstone Design 경진대회 본선진출팀 안내사항",
+          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1051838/artclView.do",
+          "date": "2026-08-13",
+          "pinned": false,
+          "author": "공학교육혁신센터",
+          "source": "icee",
+          "id": "4b0b5adcc4",
+          "category": "contest",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-01",
           "is_new": false
         }
       ]
@@ -1954,6 +1954,20 @@
           "is_new": false
         },
         {
+          "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
+          "url": "https://linkareer.com/activity/368053",
+          "date": "",
+          "pinned": false,
+          "author": "서울대학교 ANCHOR 사업단",
+          "deadline": "2026-12-14",
+          "source": "linkareer",
+          "id": "1b5b6c1108",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-01",
+          "is_new": true
+        },
+        {
           "title": "제 3회 스마트그리드 아이디어 공모전",
           "url": "https://linkareer.com/activity/365700",
           "date": "",
@@ -2012,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "사립학교교직원연금공단",
-          "deadline": "2026-12-10",
+          "deadline": "2026-12-09",
           "source": "wevity",
           "id": "cfec8e8766",
           "category": "contest",
@@ -2026,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "대구광역시 남구청, 계명대학교 창업지원단",
-          "deadline": "2026-12-10",
+          "deadline": "2026-12-09",
           "source": "wevity",
           "id": "b41b510f28",
           "category": "contest",
@@ -2040,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "국토안전관리원",
-          "deadline": "2026-12-11",
+          "deadline": "2026-12-10",
           "source": "wevity",
           "id": "f2d469e33b",
           "category": "contest",
@@ -2054,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-12",
+          "deadline": "2026-12-11",
           "source": "wevity",
           "id": "854d8a430a",
           "category": "contest",
@@ -2068,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-15",
+          "deadline": "2026-12-14",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2082,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2096,7 +2110,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2110,7 +2124,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2148,6 +2162,20 @@
           "deadline": "2026-12-01",
           "source": "devpost",
           "id": "6ccf887868",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-01",
+          "is_new": true
+        },
+        {
+          "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!) — Beginner Friendly, Machine Learning/AI, Social Good",
+          "url": "https://ml-build-challenge-4.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "ML Empowerment Foundation",
+          "deadline": "2026-12-02",
+          "source": "devpost",
+          "id": "5f2a38db9d",
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-01",
@@ -2194,20 +2222,6 @@
           "hack": true,
           "first_seen": "2026-10-27",
           "is_new": false
-        },
-        {
-          "title": "STEM2Connect AI Hackathon — Beginner Friendly, Education, Web",
-          "url": "https://stem2connect-online-hackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "STEM2Connect",
-          "deadline": "2026-12-04",
-          "source": "devpost",
-          "id": "e101467911",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-01",
-          "is_new": true
         },
         {
           "title": "Deck the Pixels — Design, Machine Learning/AI, Low/No Code",
@@ -2292,6 +2306,20 @@
           "hack": true,
           "first_seen": "2026-10-27",
           "is_new": false
+        },
+        {
+          "title": "AI OpenBuild — Beginner Friendly, Machine Learning/AI, Open Ended",
+          "url": "https://ai-openbuild.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "AI OpenBuild",
+          "deadline": "2026-12-10",
+          "source": "devpost",
+          "id": "a04bf949b4",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-01",
+          "is_new": true
         },
         {
           "title": "AWS MSP AI Hackathon — Machine Learning/AI, Productivity, Web",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01 20:17",
+  "generated_at": "2026-12-02 15:12",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 168,
+  "total": 170,
   "sources": [
     {
       "key": "ece",
@@ -903,7 +903,7 @@
           "id": "abcab18a5b",
           "category": "notice",
           "hack": false,
-          "deadline": "2026-11-30",
+          "deadline": null,
           "first_seen": "2026-11-26",
           "is_new": false
         },
@@ -1115,6 +1115,20 @@
       "error": null,
       "items": [
         {
+          "title": "「차세대통신×제조 창의 아이디어 캠프」참가학생 모집 (선착순 5명)",
+          "url": "https://jnu.nccoss.kr/www/notice/view/393?bd=notice&page=1",
+          "date": "2026-12-02",
+          "pinned": true,
+          "author": "",
+          "source": "nccoss",
+          "id": "72a3abd652",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-02",
+          "is_new": true
+        },
+        {
           "title": "2026년 한국전자통신연구원(ETRI) 견학 (★선착순 모집★)",
           "url": "https://jnu.nccoss.kr/www/notice/view/390?bd=notice&page=1",
           "date": "2026-11-11",
@@ -1309,20 +1323,6 @@
           "deadline": null,
           "first_seen": "2026-09-08",
           "is_new": false
-        },
-        {
-          "title": "2026학년도 1학기 마이크로디그리 성적 우수 장학금 신청(★선착순, ~2026. 7. 31.(금) 17:00)",
-          "url": "https://jnu.nccoss.kr/www/notice/view/375?bd=notice&page=1",
-          "date": "2026-07-24",
-          "pinned": false,
-          "author": "",
-          "source": "nccoss",
-          "id": "b498319074",
-          "category": "academic",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-09-08",
-          "is_new": false
         }
       ]
     },
@@ -1350,7 +1350,35 @@
           "is_new": false
         },
         {
-          "title": "[접수중] AI 바이브코딩 기반 앱·웹 개발 해커톤 캠프 참가자 모집",
+          "title": "[안내] 2026 기초창의설계 경진대회(2학기) 본선진출팀 발표순서 안내",
+          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1062305/artclView.do",
+          "date": "2026-11-30",
+          "pinned": false,
+          "author": "공학교육혁신센터",
+          "source": "icee",
+          "id": "48dac7c56a",
+          "category": "contest",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-02",
+          "is_new": true
+        },
+        {
+          "title": "[안내] 2026 기초창의설계 경진대회(2학기) 본선진출팀 공고",
+          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1062201/artclView.do",
+          "date": "2026-11-29",
+          "pinned": false,
+          "author": "공학교육혁신센터",
+          "source": "icee",
+          "id": "38a183ddf8",
+          "category": "contest",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-02",
+          "is_new": true
+        },
+        {
+          "title": "[접수마감] AI 바이브코딩 기반 앱·웹 개발 해커톤 캠프 참가자 모집",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1061934/artclView.do",
           "date": "2026-11-25",
           "pinned": false,
@@ -1459,34 +1487,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-10-07",
-          "is_new": false
-        },
-        {
-          "title": "[안내] 2026 Capstone Design 경진대회 본선일정표 공고",
-          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1052429/artclView.do",
-          "date": "2026-08-21",
-          "pinned": false,
-          "author": "공학교육혁신센터",
-          "source": "icee",
-          "id": "11b2cab0a2",
-          "category": "contest",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-09-08",
-          "is_new": false
-        },
-        {
-          "title": "[안내] 2026 Capstone Design 경진대회 본선진출팀 안내사항",
-          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1051838/artclView.do",
-          "date": "2026-08-13",
-          "pinned": false,
-          "author": "공학교육혁신센터",
-          "source": "icee",
-          "id": "4b0b5adcc4",
-          "category": "contest",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-01",
           "is_new": false
         }
       ]
@@ -1884,20 +1884,6 @@
       "error": null,
       "items": [
         {
-          "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
-          "url": "https://linkareer.com/activity/362183",
-          "date": "",
-          "pinned": false,
-          "author": "한국체육산업개발(주)",
-          "deadline": "2026-12-01",
-          "source": "linkareer",
-          "id": "526871ce8c",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-05",
-          "is_new": false
-        },
-        {
           "title": "2027 MOBIS Robotics Challenge 현대모비스 로보틱스 경진대회",
           "url": "https://linkareer.com/activity/364594",
           "date": "",
@@ -1940,6 +1926,20 @@
           "is_new": false
         },
         {
+          "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
+          "url": "https://linkareer.com/activity/368354",
+          "date": "",
+          "pinned": false,
+          "author": "KISTI 한국과학기술정보연구원",
+          "deadline": "2026-12-06",
+          "source": "linkareer",
+          "id": "8ad4698dd5",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-02",
+          "is_new": true
+        },
+        {
           "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
           "url": "https://linkareer.com/activity/366175",
           "date": "",
@@ -1965,6 +1965,20 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-01",
+          "is_new": true
+        },
+        {
+          "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
+          "url": "https://linkareer.com/activity/368357",
+          "date": "",
+          "pinned": false,
+          "author": "선봄(SEONBOM)",
+          "deadline": "2026-12-14",
+          "source": "linkareer",
+          "id": "722c123939",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-02",
           "is_new": true
         },
         {
@@ -1994,6 +2008,20 @@
           "hack": false,
           "first_seen": "2026-11-21",
           "is_new": false
+        },
+        {
+          "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
+          "url": "https://linkareer.com/activity/368430",
+          "date": "",
+          "pinned": false,
+          "author": "데이콘 주식회사",
+          "deadline": "2027-01-04",
+          "source": "linkareer",
+          "id": "1fad0eca74",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-02",
+          "is_new": true
         },
         {
           "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
@@ -2154,20 +2182,6 @@
       "error": null,
       "items": [
         {
-          "title": "Code for Change — Beginner Friendly, Open Ended, Social Good",
-          "url": "https://code-for-change-global.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "HackathonForEveryone",
-          "deadline": "2026-12-01",
-          "source": "devpost",
-          "id": "6ccf887868",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-01",
-          "is_new": true
-        },
-        {
           "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!) — Beginner Friendly, Machine Learning/AI, Social Good",
           "url": "https://ml-build-challenge-4.devpost.com/",
           "date": "",
@@ -2249,20 +2263,6 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-11-12",
-          "is_new": false
-        },
-        {
-          "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
-          "url": "https://slayy-hacks.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "cite & slayy",
-          "deadline": "2026-12-07",
-          "source": "devpost",
-          "id": "e7c745ffe0",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-16",
           "is_new": false
         },
         {
@@ -2420,6 +2420,20 @@
           "is_new": false
         },
         {
+          "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
+          "url": "https://slayy-hacks.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "cite & slayy",
+          "deadline": "2026-12-25",
+          "source": "devpost",
+          "id": "e7c745ffe0",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-11-16",
+          "is_new": false
+        },
+        {
           "title": "GenHacks — Beginner Friendly, IoT, Machine Learning/AI",
           "url": "https://genhacks-open.devpost.com/",
           "date": "",
@@ -2502,6 +2516,20 @@
           "hack": true,
           "first_seen": "2026-10-27",
           "is_new": false
+        },
+        {
+          "title": "Twilio Voice AI Hackathon — Machine Learning/AI, Communication, Voice skills",
+          "url": "https://twilio.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Twilio",
+          "deadline": "2027-01-25",
+          "source": "devpost",
+          "id": "0cbd317593",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-02",
+          "is_new": true
         },
         {
           "title": "Build with AI - PICO Space Program — AR/VR, Machine Learning/AI, Web",

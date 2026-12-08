@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 16:56",
+  "generated_at": "2026-12-09 05:56",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 169,
+  "total": 168,
   "sources": [
     {
       "key": "ece",
@@ -201,7 +201,7 @@
           "id": "f46d662d7a",
           "category": "job",
           "hack": false,
-          "deadline": "2026-12-07",
+          "deadline": null,
           "first_seen": "2026-11-24",
           "is_new": false
         },
@@ -326,7 +326,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "광주상공회의소 사무국 직원 채용(~10/27)",
@@ -810,7 +810,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[학생필독] 26-2 소중마일리지 상시 점검",
@@ -905,7 +905,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "전남대학교 2026학년도 동계 계절학기 운영 계획 안내(학점교류(초청))",
@@ -1937,7 +1937,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "제 3회 스마트그리드 아이디어 공모전",
@@ -2026,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "사립학교교직원연금공단",
-          "deadline": "2026-12-09",
+          "deadline": "2026-12-10",
           "source": "wevity",
           "id": "cfec8e8766",
           "category": "contest",
@@ -2040,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "대구광역시 남구청, 계명대학교 창업지원단",
-          "deadline": "2026-12-09",
+          "deadline": "2026-12-10",
           "source": "wevity",
           "id": "b41b510f28",
           "category": "contest",
@@ -2054,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "국토안전관리원",
-          "deadline": "2026-12-10",
+          "deadline": "2026-12-11",
           "source": "wevity",
           "id": "f2d469e33b",
           "category": "contest",
@@ -2068,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-11",
+          "deadline": "2026-12-12",
           "source": "wevity",
           "id": "854d8a430a",
           "category": "contest",
@@ -2082,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-14",
+          "deadline": "2026-12-15",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2096,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2110,7 +2110,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2124,7 +2124,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2153,20 +2153,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "Reddit’s Game of the Day Hackathon — Beginner Friendly, Gaming",
-          "url": "https://redditgameofday2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "reddit",
-          "deadline": "2026-12-08",
-          "source": "devpost",
-          "id": "c092466a53",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-12",
-          "is_new": false
-        },
         {
           "title": "Build Your First AI App — Education, Machine Learning/AI, Web",
           "url": "https://build-your-first-ai-app.devpost.com/",
@@ -2252,20 +2238,6 @@
           "is_new": false
         },
         {
-          "title": "BUILD 4 ALL — Beginner Friendly, Education, Machine Learning/AI",
-          "url": "https://build4all.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "CS4ALL",
-          "deadline": "2026-12-12",
-          "source": "devpost",
-          "id": "df6932038a",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-08",
-          "is_new": true
-        },
-        {
           "title": "InnovateHER Hackathon: Girls Who Code — Beginner Friendly, Open Ended, Social Good",
           "url": "https://hackathon-girls-who-code.devpost.com/",
           "date": "",
@@ -2320,6 +2292,20 @@
           "hack": true,
           "first_seen": "2026-12-01",
           "is_new": false
+        },
+        {
+          "title": "UGREEN Hackathon 2026 on AI NAS — Lifehacks, Machine Learning/AI, Productivity",
+          "url": "https://ugreenhackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "UGREEN",
+          "deadline": "2026-12-16",
+          "source": "devpost",
+          "id": "bcb0b6cf43",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-09",
+          "is_new": true
         },
         {
           "title": "AI Agents for Founders Challenge — HETIC 2026 — Low/No Code, Machine Learning/AI, Productivity",
@@ -2417,7 +2403,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-04",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "InnovArt 2027: Art and Technology Hack Day — Music/Art, Beginner Friendly, Open Ended",

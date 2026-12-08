@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 07:10",
+  "generated_at": "2026-12-08 16:56",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 170,
+  "total": 169,
   "sources": [
     {
       "key": "ece",
@@ -164,6 +164,20 @@
       "error": null,
       "items": [
         {
+          "title": "온라인 직무부트캠프 - 반도체 설비기술, 제약/바이오(~12/16)",
+          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1063187/artclView.do",
+          "date": "2026-12-08",
+          "pinned": false,
+          "author": "조은혜",
+          "source": "eng",
+          "id": "958b8e94ce",
+          "category": "notice",
+          "hack": false,
+          "deadline": "2026-12-16",
+          "first_seen": "2026-12-08",
+          "is_new": true
+        },
+        {
           "title": "2027학년도 공과대학 수시모집 학생부종합전형 예비모임장소 안내도 공지",
           "url": "https://eng.jnu.ac.kr/bbs/eng/993/1062307/artclView.do",
           "date": "2026-12-01",
@@ -284,20 +298,6 @@
           "source": "eng",
           "id": "619cf12e33",
           "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-04",
-          "is_new": false
-        },
-        {
-          "title": "[2026.11.4.(수) 14:00~15:00] 2026년 조선내화 채용설명회",
-          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1059806/artclView.do",
-          "date": "2026-11-03",
-          "pinned": false,
-          "author": "조은혜",
-          "source": "eng",
-          "id": "3240b9cc75",
-          "category": "job",
           "hack": false,
           "deadline": null,
           "first_seen": "2026-11-04",
@@ -757,6 +757,48 @@
       "error": null,
       "items": [
         {
+          "title": "[인공지능부트캠프사업단] 교과형 교육 프로그램 참여학생 모집",
+          "url": "https://sojoong.kr/notice/notice-board/?uid=1092&mod=document",
+          "date": "2026-12-08",
+          "pinned": true,
+          "author": "",
+          "source": "sojoong",
+          "id": "3a78a59628",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-08",
+          "is_new": true
+        },
+        {
+          "title": "★[학생필독] 2026년 2차 (하반기) 마일리지 반려건 및 필수서류 최종 제출마감 기간 안내★",
+          "url": "https://sojoong.kr/notice/notice-board/?uid=1091&mod=document",
+          "date": "2026-12-08",
+          "pinned": true,
+          "author": "",
+          "source": "sojoong",
+          "id": "42302f74e0",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-08",
+          "is_new": true
+        },
+        {
+          "title": "[학생필독] ★★2026년 2차(하반기) 소중마일리지 1차 결과 공지★★",
+          "url": "https://sojoong.kr/notice/notice-board/?uid=1090&mod=document",
+          "date": "2026-12-08",
+          "pinned": true,
+          "author": "",
+          "source": "sojoong",
+          "id": "0a432ce856",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-08",
+          "is_new": true
+        },
+        {
           "title": "[학생필독] 마일리지 관련 안내",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1088&mod=document",
           "date": "2026-12-04",
@@ -799,34 +841,6 @@
           "is_new": false
         },
         {
-          "title": "[추가모집] 2026년 동계 계절학기 해외 인턴십(필리핀) 참여학생 모집_4주 과정",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1081&mod=document",
-          "date": "2026-11-23",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "31c50d630c",
-          "category": "job",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-24",
-          "is_new": false
-        },
-        {
-          "title": "[학생모집] (해외취업박람회) 2026 전남광주 글로벌 커리어 박람회 참여 신청 안내 ( ~ 11월 17일 18:00까지 )",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1063&mod=document",
-          "date": "2026-11-13",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "2315bad2e8",
-          "category": "job",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-14",
-          "is_new": false
-        },
-        {
           "title": "[학생모집] 2026년 동계 계절학기 해외 인턴십(필리핀) 참여학생 모집_4주 과정",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1062&mod=document",
           "date": "2026-11-13",
@@ -841,59 +855,17 @@
           "is_new": false
         },
         {
-          "title": "[모집공고] SW중심대학사업단 2026년 동계 계절학기 인턴십(현장실습) 학생 모집",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1059&mod=document",
-          "date": "2026-11-08",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "8f5b33d4cf",
-          "category": "job",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-08",
-          "is_new": false
-        },
-        {
-          "title": "<인공지능부트캠프사업단-2026학년도 동계 교육과정 참가자 모집>",
+          "title": "<인공지능부트캠프사업단-2026학년도 동계 계절학기 교육과정 모집(비교과)>_(공지글 수정)",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1058&mod=document",
           "date": "2026-11-04",
           "pinned": true,
           "author": "",
           "source": "sojoong",
           "id": "a08e07af19",
-          "category": "notice",
+          "category": "academic",
           "hack": false,
           "deadline": null,
           "first_seen": "2026-11-05",
-          "is_new": false
-        },
-        {
-          "title": "[모집홍보] 2026 METAmobility 자율주행 자동차 경진대회",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1048&mod=document",
-          "date": "2026-10-19",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "90ac8dae3a",
-          "category": "contest",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-20",
-          "is_new": false
-        },
-        {
-          "title": "[학생모집] 2026년 동계 계절학기 해외(일본) 인턴십(4주) 참여학생 추가모집 ( ~ 10월 25일(일)까지)",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1047&mod=document",
-          "date": "2026-10-16",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "2abe246d34",
-          "category": "job",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-16",
           "is_new": false
         }
       ]
@@ -1364,6 +1336,20 @@
           "is_new": false
         },
         {
+          "title": "[외부교육] [접수중] 인터랙티브 AI 반려식물 제작과정 참가자 모집",
+          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1063238/artclView.do",
+          "date": "2026-12-08",
+          "pinned": false,
+          "author": "공학교육혁신센터",
+          "source": "icee",
+          "id": "6f61b678e3",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-08",
+          "is_new": true
+        },
+        {
           "title": "[안내] 2026 기초창의설계 경진대회(2학기) 본선진출팀 발표순서 안내",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1062305/artclView.do",
           "date": "2026-11-30",
@@ -1420,7 +1406,7 @@
           "is_new": false
         },
         {
-          "title": "[외부교육] [접수마감] 2026 드론 운영 및 촬영 전문가 양성과정 참가자 모집",
+          "title": "[외부교육] [마감] 2026 드론 운영 및 촬영 전문가 양성과정 참가자 모집",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1059513/artclView.do",
           "date": "2026-11-02",
           "pinned": false,
@@ -1487,20 +1473,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-10-14",
-          "is_new": false
-        },
-        {
-          "title": "[접수마감] 2026 공학페스티벌 공대생심사단 모집",
-          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1056446/artclView.do",
-          "date": "2026-09-29",
-          "pinned": false,
-          "author": "공학교육혁신센터",
-          "source": "icee",
-          "id": "8c91249f24",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-07",
           "is_new": false
         }
       ]
@@ -1912,6 +1884,20 @@
           "is_new": false
         },
         {
+          "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
+          "url": "https://linkareer.com/activity/369648",
+          "date": "",
+          "pinned": false,
+          "author": "서울대학교 ANCHOR 사업단",
+          "deadline": "2026-12-14",
+          "source": "linkareer",
+          "id": "13aff5f4de",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-08",
+          "is_new": true
+        },
+        {
           "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
           "url": "https://linkareer.com/activity/368053",
           "date": "",
@@ -2040,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "사립학교교직원연금공단",
-          "deadline": "2026-12-10",
+          "deadline": "2026-12-09",
           "source": "wevity",
           "id": "cfec8e8766",
           "category": "contest",
@@ -2054,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "대구광역시 남구청, 계명대학교 창업지원단",
-          "deadline": "2026-12-10",
+          "deadline": "2026-12-09",
           "source": "wevity",
           "id": "b41b510f28",
           "category": "contest",
@@ -2068,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "국토안전관리원",
-          "deadline": "2026-12-11",
+          "deadline": "2026-12-10",
           "source": "wevity",
           "id": "f2d469e33b",
           "category": "contest",
@@ -2082,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-12",
+          "deadline": "2026-12-11",
           "source": "wevity",
           "id": "854d8a430a",
           "category": "contest",
@@ -2096,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-15",
+          "deadline": "2026-12-14",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2110,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2124,7 +2110,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2138,7 +2124,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2238,20 +2224,6 @@
           "is_new": true
         },
         {
-          "title": "Taskforge — Beginner Friendly, Quantum",
-          "url": "https://taskforge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "HackathonForEveryone",
-          "deadline": "2026-12-10",
-          "source": "devpost",
-          "id": "2701f36432",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-08",
-          "is_new": true
-        },
-        {
           "title": "AWS MSP AI Hackathon — Machine Learning/AI, Productivity, Web",
           "url": "https://aws-agentic-msp.devpost.com/",
           "date": "",
@@ -2278,6 +2250,20 @@
           "hack": true,
           "first_seen": "2026-11-13",
           "is_new": false
+        },
+        {
+          "title": "BUILD 4 ALL — Beginner Friendly, Education, Machine Learning/AI",
+          "url": "https://build4all.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "CS4ALL",
+          "deadline": "2026-12-12",
+          "source": "devpost",
+          "id": "df6932038a",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-08",
+          "is_new": true
         },
         {
           "title": "InnovateHER Hackathon: Girls Who Code — Beginner Friendly, Open Ended, Social Good",

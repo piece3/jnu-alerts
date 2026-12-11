@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11 11:02",
+  "generated_at": "2026-12-11 20:51",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 169,
+  "total": 167,
   "sources": [
     {
       "key": "ece",
@@ -757,6 +757,20 @@
       "error": null,
       "items": [
         {
+          "title": "[학생필독] ★★2026년 2차(하반기) 소중마일리지 최종 결과 공지★★",
+          "url": "https://sojoong.kr/notice/notice-board/?uid=1096&mod=document",
+          "date": "2026-12-11",
+          "pinned": true,
+          "author": "",
+          "source": "sojoong",
+          "id": "fcb1d69c0d",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-11",
+          "is_new": true
+        },
+        {
           "title": "[AI부트캠프사업단] 2026학년도 동계 인턴십(현장실습) 3차 추가 모집 안내",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1094&mod=document",
           "date": "2026-12-09",
@@ -799,76 +813,6 @@
           "is_new": true
         },
         {
-          "title": "★[학생필독] 2026년 2차 (하반기) 마일리지 반려건 및 필수서류 최종 제출마감 기간 안내★",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1091&mod=document",
-          "date": "2026-12-08",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "42302f74e0",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-08",
-          "is_new": true
-        },
-        {
-          "title": "[학생필독] ★★2026년 2차(하반기) 소중마일리지 1차 결과 공지★★",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1090&mod=document",
-          "date": "2026-12-08",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "0a432ce856",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-08",
-          "is_new": true
-        },
-        {
-          "title": "[학생필독] 마일리지 관련 안내",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1088&mod=document",
-          "date": "2026-12-04",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "90c2f06138",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-04",
-          "is_new": false
-        },
-        {
-          "title": "[학생필독] 26-2 소중마일리지 상시 점검",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1086&mod=document",
-          "date": "2026-12-01",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "9f192739db",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-01",
-          "is_new": false
-        },
-        {
-          "title": "[학생필독] 2026년 소프트웨어중심대학사업 2차(하반기) 소중마일리지 신청 안내 (~12.4.까지)",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1082&mod=document",
-          "date": "2026-11-24",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "29d7bb3468",
-          "category": "academic",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-24",
-          "is_new": false
-        },
-        {
           "title": "[학생모집] 2026년 동계 계절학기 해외 인턴십(필리핀) 참여학생 모집_4주 과정",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1062&mod=document",
           "date": "2026-11-13",
@@ -907,6 +851,20 @@
       "stale": false,
       "error": null,
       "items": [
+        {
+          "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(12/16~12/23)",
+          "url": "https://aicoss.ac.kr/www/notice/view/4143?bd=notice&page=1",
+          "date": "2026-12-11",
+          "pinned": true,
+          "author": "",
+          "source": "aicoss",
+          "id": "e1328aa978",
+          "category": "academic",
+          "hack": false,
+          "deadline": "2026-12-23",
+          "first_seen": "2026-12-11",
+          "is_new": true
+        },
         {
           "title": "COSS사업 참여학생 수기 공모전 안내(~12/20까지)",
           "url": "https://aicoss.ac.kr/www/notice/view/4142?bd=notice&page=1",
@@ -1102,20 +1060,6 @@
           "deadline": null,
           "first_seen": "2026-10-21",
           "is_new": false
-        },
-        {
-          "title": "(마감)글로벌 AI 역량강화 교육과정(Microsoft AI-901) 교육생 추가 모집 안내",
-          "url": "https://aicoss.ac.kr/www/notice/view/4124?bd=notice&page=1",
-          "date": "2026-10-19",
-          "pinned": false,
-          "author": "",
-          "source": "aicoss",
-          "id": "6026ef8233",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-20",
-          "is_new": false
         }
       ]
     },
@@ -1129,7 +1073,7 @@
       "error": null,
       "items": [
         {
-          "title": "「차세대통신×제조 창의 아이디어 캠프」참가학생 모집 (선착순 5명)",
+          "title": "「차세대통신×제조 창의 아이디어 캠프」참가학생 모집 (모집 마감)",
           "url": "https://jnu.nccoss.kr/www/notice/view/393?bd=notice&page=1",
           "date": "2026-12-02",
           "pinned": false,
@@ -1954,6 +1898,20 @@
           "is_new": false
         },
         {
+          "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+          "url": "https://linkareer.com/activity/370690",
+          "date": "",
+          "pinned": false,
+          "author": "베이글코드",
+          "deadline": "2026-12-20",
+          "source": "linkareer",
+          "id": "c7ee6818fe",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-11",
+          "is_new": true
+        },
+        {
           "title": "2026 LangChain Personal Agent Hackathon",
           "url": "https://linkareer.com/activity/369171",
           "date": "",
@@ -1982,18 +1940,18 @@
           "is_new": false
         },
         {
-          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
-          "url": "https://linkareer.com/activity/358358",
+          "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
+          "url": "https://linkareer.com/activity/370697",
           "date": "",
           "pinned": false,
-          "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "author": "우석대학교",
+          "deadline": "2027-01-01",
           "source": "linkareer",
-          "id": "a63734c349",
+          "id": "85a05f2e09",
           "category": "contest",
           "hack": false,
-          "first_seen": "2026-11-21",
-          "is_new": false
+          "first_seen": "2026-12-11",
+          "is_new": true
         },
         {
           "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
@@ -2068,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-12",
+          "deadline": "2026-12-11",
           "source": "wevity",
           "id": "854d8a430a",
           "category": "contest",
@@ -2082,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-15",
+          "deadline": "2026-12-14",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2096,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2110,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2124,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2138,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2404,6 +2362,20 @@
           "hack": true,
           "first_seen": "2026-11-09",
           "is_new": false
+        },
+        {
+          "title": "HackTheFashion Global'26 — AR/VR, Beginner Friendly, Machine Learning/AI",
+          "url": "https://hackthefashion-global-26.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "AI SKILLS LAB KIET",
+          "deadline": "2026-12-31",
+          "source": "devpost",
+          "id": "be49fabcad",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-11",
+          "is_new": true
         },
         {
           "title": "Zyrelyx Global AI Hackathon — Machine Learning/AI, Open Ended, Web",

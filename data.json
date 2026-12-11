@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10 19:54",
+  "generated_at": "2026-12-11 11:02",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 172,
+  "total": 169,
   "sources": [
     {
       "key": "ece",
@@ -895,20 +895,6 @@
           "deadline": null,
           "first_seen": "2026-11-05",
           "is_new": false
-        },
-        {
-          "title": "New",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1095&mod=document",
-          "date": "2026-12-09",
-          "pinned": false,
-          "author": "",
-          "source": "sojoong",
-          "id": "0ab889cde5",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-10",
-          "is_new": true
         }
       ]
     },
@@ -987,7 +973,7 @@
           "id": "07e869ca56",
           "category": "notice",
           "hack": false,
-          "deadline": "2026-12-09",
+          "deadline": null,
           "first_seen": "2026-12-08",
           "is_new": true
         },
@@ -2077,26 +2063,12 @@
       "error": null,
       "items": [
         {
-          "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112568",
-          "date": "",
-          "pinned": false,
-          "author": "국토안전관리원",
-          "deadline": "2026-12-10",
-          "source": "wevity",
-          "id": "f2d469e33b",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-26",
-          "is_new": false
-        },
-        {
           "title": "2026년 서울교육 AI 활용 공모전",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112438",
           "date": "",
           "pinned": false,
           "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-11",
+          "deadline": "2026-12-12",
           "source": "wevity",
           "id": "854d8a430a",
           "category": "contest",
@@ -2110,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-14",
+          "deadline": "2026-12-15",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2124,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2138,7 +2110,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2152,7 +2124,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2166,7 +2138,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2196,48 +2168,6 @@
       "error": null,
       "items": [
         {
-          "title": "AI OpenBuild — Beginner Friendly, Machine Learning/AI, Open Ended",
-          "url": "https://ai-openbuild.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "AI OpenBuild",
-          "deadline": "2026-12-10",
-          "source": "devpost",
-          "id": "a04bf949b4",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-05",
-          "is_new": false
-        },
-        {
-          "title": "Green Shift Hacks — Beginner Friendly, Social Good",
-          "url": "https://green-shift-hacks.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "HackathonForEveryone",
-          "deadline": "2026-12-10",
-          "source": "devpost",
-          "id": "45f227863e",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-07",
-          "is_new": true
-        },
-        {
-          "title": "Taskforge — Beginner Friendly, Quantum",
-          "url": "https://taskforge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "HackathonForEveryone",
-          "deadline": "2026-12-10",
-          "source": "devpost",
-          "id": "2701f36432",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-10",
-          "is_new": true
-        },
-        {
           "title": "AWS MSP AI Hackathon — Machine Learning/AI, Productivity, Web",
           "url": "https://aws-agentic-msp.devpost.com/",
           "date": "",
@@ -2250,6 +2180,20 @@
           "hack": true,
           "first_seen": "2026-11-03",
           "is_new": false
+        },
+        {
+          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Creators AI ",
+          "deadline": "2026-12-11",
+          "source": "devpost",
+          "id": "97d2b9d805",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-11",
+          "is_new": true
         },
         {
           "title": "Relate by Neo4j Hackathon — Databases, Machine Learning/AI, Productivity",
@@ -2418,6 +2362,20 @@
           "hack": true,
           "first_seen": "2026-10-28",
           "is_new": false
+        },
+        {
+          "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
+          "url": "https://frontier26.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "LoveHack",
+          "deadline": "2026-12-24",
+          "source": "devpost",
+          "id": "d16669cbb8",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-11",
+          "is_new": true
         },
         {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",

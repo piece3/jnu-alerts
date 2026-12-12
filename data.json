@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12 10:57",
+  "generated_at": "2026-12-12 21:01",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 166,
+  "total": 167,
   "sources": [
     {
       "key": "ece",
@@ -2031,8 +2031,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21",
       "kind": "wevity",
       "group": "ext",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.wevity.com', port=443): Read timed out. (read timeout=25)",
       "items": [
         {
           "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
@@ -2249,6 +2249,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-10",
+          "is_new": true
+        },
+        {
+          "title": "STEM For Tomorrow — AR/VR, Beginner Friendly, Social Good",
+          "url": "https://stem-for-tomorrow.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-19",
+          "source": "devpost",
+          "id": "364354cf3f",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-12",
           "is_new": true
         },
         {

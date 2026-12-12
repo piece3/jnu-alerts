@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11 20:51",
+  "generated_at": "2026-12-12 10:57",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 167,
+  "total": 166,
   "sources": [
     {
       "key": "ece",
@@ -1940,6 +1940,20 @@
           "is_new": false
         },
         {
+          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
+          "url": "https://linkareer.com/activity/358358",
+          "date": "",
+          "pinned": false,
+          "author": "중앙대학교",
+          "deadline": "2026-12-31",
+          "source": "linkareer",
+          "id": "a63734c349",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-12",
+          "is_new": true
+        },
+        {
           "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
           "url": "https://linkareer.com/activity/370697",
           "date": "",
@@ -2021,26 +2035,12 @@
       "error": null,
       "items": [
         {
-          "title": "2026년 서울교육 AI 활용 공모전",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112438",
-          "date": "",
-          "pinned": false,
-          "author": "서울특별시동부교육지원청",
-          "deadline": "2026-12-11",
-          "source": "wevity",
-          "id": "854d8a430a",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-20",
-          "is_new": false
-        },
-        {
           "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112299",
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-14",
+          "deadline": "2026-12-15",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2054,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2068,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2082,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2096,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2126,48 +2126,6 @@
       "error": null,
       "items": [
         {
-          "title": "AWS MSP AI Hackathon — Machine Learning/AI, Productivity, Web",
-          "url": "https://aws-agentic-msp.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "AWS",
-          "deadline": "2026-12-11",
-          "source": "devpost",
-          "id": "46324117d7",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-03",
-          "is_new": false
-        },
-        {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-11",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-11",
-          "is_new": true
-        },
-        {
-          "title": "Relate by Neo4j Hackathon — Databases, Machine Learning/AI, Productivity",
-          "url": "https://relate.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Neo4j",
-          "deadline": "2026-12-11",
-          "source": "devpost",
-          "id": "13294d951c",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-13",
-          "is_new": false
-        },
-        {
           "title": "BUILD 4 ALL — Beginner Friendly, Education, Machine Learning/AI",
           "url": "https://build4all.devpost.com/",
           "date": "",
@@ -2179,6 +2137,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-09",
+          "is_new": true
+        },
+        {
+          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Creators AI ",
+          "deadline": "2026-12-12",
+          "source": "devpost",
+          "id": "97d2b9d805",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-11",
           "is_new": true
         },
         {
@@ -2291,7 +2263,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-07",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
@@ -2488,6 +2460,20 @@
           "hack": true,
           "first_seen": "2026-11-19",
           "is_new": false
+        },
+        {
+          "title": "HackOut! 2027 — Quantum, Beginner Friendly, Social Good",
+          "url": "https://hackout-branchout.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "BranchOut!",
+          "deadline": "2027-02-01",
+          "source": "devpost",
+          "id": "b3dcd73688",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-12",
+          "is_new": true
         },
         {
           "title": "Teens in AI Global Challenge 2027 — Databases, Web, Beginner Friendly",

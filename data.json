@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12 21:01",
+  "generated_at": "2026-12-13 09:37",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 167,
+  "total": 165,
   "sources": [
     {
       "key": "ece",
@@ -175,7 +175,7 @@
           "hack": false,
           "deadline": "2026-12-16",
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2027학년도 공과대학 수시모집 학생부종합전형 예비모임장소 안내도 공지",
@@ -257,7 +257,7 @@
           "id": "89c83e468e",
           "category": "job",
           "hack": false,
-          "deadline": "2026-12-11",
+          "deadline": null,
           "first_seen": "2026-11-11",
           "is_new": false
         },
@@ -810,7 +810,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[학생모집] 2026년 동계 계절학기 해외 인턴십(필리핀) 참여학생 모집_4주 과정",
@@ -933,7 +933,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AICOSS 제주 Re:Local 수요조사 안내(~11/30까지)",
@@ -1333,7 +1333,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[안내] 2026 기초창의설계 경진대회(2학기) 본선진출팀 발표순서 안내",
@@ -1842,20 +1842,6 @@
       "error": null,
       "items": [
         {
-          "title": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
-          "url": "https://linkareer.com/activity/368794",
-          "date": "",
-          "pinned": false,
-          "author": "해커온",
-          "deadline": "2026-12-12",
-          "source": "linkareer",
-          "id": "e3e47680ec",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-03",
-          "is_new": false
-        },
-        {
           "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
           "url": "https://linkareer.com/activity/369648",
           "date": "",
@@ -1867,7 +1853,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
@@ -2021,7 +2007,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -2031,8 +2017,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21",
       "kind": "wevity",
       "group": "ext",
-      "stale": true,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.wevity.com', port=443): Read timed out. (read timeout=25)",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
@@ -2103,6 +2089,20 @@
           "hack": false,
           "first_seen": "2026-11-13",
           "is_new": false
+        },
+        {
+          "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
+          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112818",
+          "date": "",
+          "pinned": false,
+          "author": "교육부, 한국장학재단",
+          "deadline": "2027-01-01",
+          "source": "wevity",
+          "id": "5c249f0b63",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-13",
+          "is_new": true
         }
       ]
     },
@@ -2126,34 +2126,6 @@
       "error": null,
       "items": [
         {
-          "title": "BUILD 4 ALL — Beginner Friendly, Education, Machine Learning/AI",
-          "url": "https://build4all.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "CS4ALL",
-          "deadline": "2026-12-12",
-          "source": "devpost",
-          "id": "df6932038a",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-09",
-          "is_new": true
-        },
-        {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-12",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-11",
-          "is_new": true
-        },
-        {
           "title": "InnovateHER Hackathon: Girls Who Code — Beginner Friendly, Open Ended, Social Good",
           "url": "https://hackathon-girls-who-code.devpost.com/",
           "date": "",
@@ -2165,6 +2137,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-08",
+          "is_new": false
+        },
+        {
+          "title": "UGREEN Hackathon 2026 on AI NAS — Lifehacks, Machine Learning/AI, Productivity",
+          "url": "https://ugreenhackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "UGREEN",
+          "deadline": "2026-12-13",
+          "source": "devpost",
+          "id": "bcb0b6cf43",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-09",
           "is_new": true
         },
         {
@@ -2208,20 +2194,6 @@
           "hack": true,
           "first_seen": "2026-12-01",
           "is_new": false
-        },
-        {
-          "title": "UGREEN Hackathon 2026 on AI NAS — Lifehacks, Machine Learning/AI, Productivity",
-          "url": "https://ugreenhackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "UGREEN",
-          "deadline": "2026-12-16",
-          "source": "devpost",
-          "id": "bcb0b6cf43",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-09",
-          "is_new": true
         },
         {
           "title": "AI Agents for Founders Challenge — HETIC 2026 — Low/No Code, Machine Learning/AI, Productivity",
@@ -2501,7 +2473,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-08",
-          "is_new": true
+          "is_new": false
         }
       ]
     }

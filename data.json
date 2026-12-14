@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 09:12",
+  "generated_at": "2026-12-14 19:19",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 166,
+  "total": 167,
   "sources": [
     {
       "key": "ece",
@@ -9,8 +9,8 @@
       "url": "https://ece.jnu.ac.kr/bbs/ece/2770/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='ece.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/ece/2770/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='ece.jnu.ac.kr', port=443): Failed to resolve 'ece.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "[강좌] 전남대 반도체특성화대학사업단 2026학년도 하반기 반도체 특강 안내",
@@ -160,8 +160,8 @@
       "url": "https://eng.jnu.ac.kr/bbs/eng/993/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='eng.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/eng/993/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='eng.jnu.ac.kr', port=443): Failed to resolve 'eng.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "온라인 직무부트캠프 - 반도체 설비기술, 제약/바이오(~12/16)",
@@ -311,8 +311,8 @@
       "url": "https://eng.jnu.ac.kr/bbs/eng/1287/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='eng.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/eng/1287/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='eng.jnu.ac.kr', port=443): Failed to resolve 'eng.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "[광주 근무] ㈜제이더블유테크널러지(반도체 장비 업체) 다이본딩 장비 셋업 엔지니어 채용(",
@@ -463,7 +463,7 @@
       "kind": "jnu",
       "group": "jnu",
       "stale": true,
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Read timed out. (read timeout=25)",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Max retries exceeded with url: /WebApp/web/HOM/COM/Board/board.aspx?boardID=5 (Caused by NameResolutionError(\"HTTPSConnection(host='www.jnu.ac.kr', port=443): Failed to resolve 'www.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "[모집공고] 제24회 2026 전남대학교 창업 아이템 경진대회",
@@ -848,8 +848,8 @@
       "url": "https://aicoss.ac.kr/www/notice/",
       "kind": "www",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='aicoss.ac.kr', port=443): Max retries exceeded with url: /www/notice/ (Caused by NameResolutionError(\"HTTPSConnection(host='aicoss.ac.kr', port=443): Failed to resolve 'aicoss.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(12/16~12/23)",
@@ -1290,8 +1290,8 @@
       "url": "https://icee.jnu.ac.kr/bbs/icee/2798/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='icee.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/icee/2798/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='icee.jnu.ac.kr', port=443): Failed to resolve 'icee.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "포트폴리오 우수작 및 공학수기집 게재 안내",
@@ -1455,8 +1455,8 @@
       "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='diasporabk21.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/diasporabk21/741/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='diasporabk21.jnu.ac.kr', port=443): Failed to resolve 'diasporabk21.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "[신입생 모집] 2027학년도 전기(2차) 일반대학원 신입생 모집(일반전형)",
@@ -1982,6 +1982,20 @@
           "is_new": false
         },
         {
+          "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
+          "url": "https://linkareer.com/activity/370965",
+          "date": "",
+          "pinned": false,
+          "author": "과학기술정보통신부",
+          "deadline": "2027-01-07",
+          "source": "linkareer",
+          "id": "42cd3e236e",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-14",
+          "is_new": true
+        },
+        {
           "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
           "url": "https://linkareer.com/activity/365130",
           "date": "",
@@ -2026,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "국토교통부",
-          "deadline": "2026-12-15",
+          "deadline": "2026-12-14",
           "source": "wevity",
           "id": "5382e3dbd9",
           "category": "contest",
@@ -2040,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2054,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2068,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2082,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2096,7 +2110,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2194,20 +2208,6 @@
           "hack": true,
           "first_seen": "2026-11-05",
           "is_new": false
-        },
-        {
-          "title": "Innovate for Impact — AR/VR, Beginner Friendly, Education",
-          "url": "https://innovate-for-impact-32265.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-18",
-          "source": "devpost",
-          "id": "73c4fc7b3a",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-13",
-          "is_new": true
         },
         {
           "title": "Ryze Hacks 2026 — Education, Beginner Friendly, Productivity",
@@ -2432,6 +2432,20 @@
           "hack": true,
           "first_seen": "2026-10-27",
           "is_new": false
+        },
+        {
+          "title": "Syntax Hacks 2026 — Open Ended",
+          "url": "https://syntax-hacks-2026.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Syntax Hacks Team",
+          "deadline": "2027-01-17",
+          "source": "devpost",
+          "id": "9cae4c4652",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-14",
+          "is_new": true
         },
         {
           "title": "Twilio Voice AI Hackathon — Machine Learning/AI, Communication, Voice skills",

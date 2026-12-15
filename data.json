@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15 14:44",
+  "generated_at": "2026-12-16 01:17",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 164,
+  "total": 162,
   "sources": [
     {
       "key": "ece",
@@ -768,7 +768,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-11",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[AI부트캠프사업단] 2026학년도 동계 인턴십(현장실습) 3차 추가 모집 안내",
@@ -877,7 +877,7 @@
           "hack": false,
           "deadline": "2026-12-23",
           "first_seen": "2026-12-11",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "COSS사업 참여학생 수기 공모전 안내(~12/20까지)",
@@ -1322,7 +1322,7 @@
           "is_new": false
         },
         {
-          "title": "[접수중] [외부교육] 인터랙티브 AI 반려식물 제작과정 참가자 모집",
+          "title": "[외부교육] [마감] 인터랙티브 AI 반려식물 제작과정 참가자 모집",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1063238/artclView.do",
           "date": "2026-12-08",
           "pinned": false,
@@ -1853,7 +1853,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-11",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026 LangChain Personal Agent Hackathon",
@@ -1909,7 +1909,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-11",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
@@ -1938,6 +1938,20 @@
           "hack": true,
           "first_seen": "2026-12-02",
           "is_new": false
+        },
+        {
+          "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+          "url": "https://linkareer.com/activity/371415",
+          "date": "",
+          "pinned": false,
+          "author": "(주)인공지능팩토리",
+          "deadline": "2027-01-07",
+          "source": "linkareer",
+          "id": "6dfbdbb93d",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-16",
+          "is_new": true
         },
         {
           "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
@@ -2012,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2026,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2040,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2054,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2068,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2097,48 +2111,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-15",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-14",
-          "is_new": true
-        },
-        {
-          "title": "QNX Global Hackathon — IoT, Machine Learning/AI, Open Ended",
-          "url": "https://qnx.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "QNX",
-          "deadline": "2026-12-15",
-          "source": "devpost",
-          "id": "7d93b31e16",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-03",
-          "is_new": false
-        },
-        {
-          "title": "Silicon Valley Buildathon — Open Ended, Beginner Friendly, Low/No Code",
-          "url": "https://silicon-valley-buildathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Silicon Hacks Team",
-          "deadline": "2026-12-15",
-          "source": "devpost",
-          "id": "772adb6fff",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-05",
-          "is_new": false
-        },
         {
           "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!) — Beginner Friendly, Machine Learning/AI, Social Good",
           "url": "https://ml-build-challenge-4.devpost.com/",
@@ -2249,7 +2221,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-11",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
@@ -2305,7 +2277,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-11",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Zyrelyx Global AI Hackathon — Machine Learning/AI, Open Ended, Web",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 19:19",
+  "generated_at": "2026-12-15 14:44",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 167,
+  "total": 164,
   "sources": [
     {
       "key": "ece",
@@ -9,8 +9,8 @@
       "url": "https://ece.jnu.ac.kr/bbs/ece/2770/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='ece.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/ece/2770/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='ece.jnu.ac.kr', port=443): Failed to resolve 'ece.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[강좌] 전남대 반도체특성화대학사업단 2026학년도 하반기 반도체 특강 안내",
@@ -160,9 +160,23 @@
       "url": "https://eng.jnu.ac.kr/bbs/eng/993/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='eng.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/eng/993/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='eng.jnu.ac.kr', port=443): Failed to resolve 'eng.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
+        {
+          "title": "2026학년도 대학원 핵심역량 교과·비교과 프로그램 공모전 안내",
+          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1063811/artclView.do",
+          "date": "2026-12-14",
+          "pinned": false,
+          "author": "김현희",
+          "source": "eng",
+          "id": "306eeb6400",
+          "category": "contest",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-15",
+          "is_new": true
+        },
         {
           "title": "온라인 직무부트캠프 - 반도체 설비기술, 제약/바이오(~12/16)",
           "url": "https://eng.jnu.ac.kr/bbs/eng/993/1063187/artclView.do",
@@ -288,20 +302,6 @@
           "deadline": null,
           "first_seen": "2026-11-04",
           "is_new": false
-        },
-        {
-          "title": "[2026.11.9.] 2026 전남대학교 JOB FESTA",
-          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1059809/artclView.do",
-          "date": "2026-11-03",
-          "pinned": false,
-          "author": "조은혜",
-          "source": "eng",
-          "id": "619cf12e33",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-04",
-          "is_new": false
         }
       ]
     },
@@ -311,8 +311,8 @@
       "url": "https://eng.jnu.ac.kr/bbs/eng/1287/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='eng.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/eng/1287/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='eng.jnu.ac.kr', port=443): Failed to resolve 'eng.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[광주 근무] ㈜제이더블유테크널러지(반도체 장비 업체) 다이본딩 장비 셋업 엔지니어 채용(",
@@ -463,7 +463,7 @@
       "kind": "jnu",
       "group": "jnu",
       "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Max retries exceeded with url: /WebApp/web/HOM/COM/Board/board.aspx?boardID=5 (Caused by NameResolutionError(\"HTTPSConnection(host='www.jnu.ac.kr', port=443): Failed to resolve 'www.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Read timed out. (read timeout=25)",
       "items": [
         {
           "title": "[모집공고] 제24회 2026 전남대학교 창업 아이템 경진대회",
@@ -848,9 +848,23 @@
       "url": "https://aicoss.ac.kr/www/notice/",
       "kind": "www",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='aicoss.ac.kr', port=443): Max retries exceeded with url: /www/notice/ (Caused by NameResolutionError(\"HTTPSConnection(host='aicoss.ac.kr', port=443): Failed to resolve 'aicoss.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
+        {
+          "title": "AICOSS 자율주행 경진대회 참여 안내(~12/22까지)",
+          "url": "https://aicoss.ac.kr/www/notice/view/4145?bd=notice&page=1",
+          "date": "2026-12-15",
+          "pinned": true,
+          "author": "",
+          "source": "aicoss",
+          "id": "fb14a6dc4d",
+          "category": "contest",
+          "hack": false,
+          "deadline": "2026-12-22",
+          "first_seen": "2026-12-15",
+          "is_new": true
+        },
         {
           "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(12/16~12/23)",
           "url": "https://aicoss.ac.kr/www/notice/view/4143?bd=notice&page=1",
@@ -877,7 +891,7 @@
           "hack": false,
           "deadline": "2026-12-20",
           "first_seen": "2026-12-10",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026년도 11월호 AICOSS 레터",
@@ -922,7 +936,7 @@
           "is_new": false
         },
         {
-          "title": "AICOSS 제주 Re:Local 참여인원 모집 안내(~12/09까지)",
+          "title": "AICOSS 제주 Re:Local 참여인원 모집 안내(선정결과 공개)",
           "url": "https://aicoss.ac.kr/www/notice/view/4140?bd=notice&page=1",
           "date": "2026-12-07",
           "pinned": false,
@@ -1045,20 +1059,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-10-23",
-          "is_new": false
-        },
-        {
-          "title": "「AI 도구가 Data Scientist의 업무를 어떻게 변화시키고 있는가」 특강 신청 안내",
-          "url": "https://aicoss.ac.kr/www/notice/view/4125?bd=notice&page=1",
-          "date": "2026-10-21",
-          "pinned": false,
-          "author": "",
-          "source": "aicoss",
-          "id": "ae1ca8e8e0",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-21",
           "is_new": false
         }
       ]
@@ -1290,8 +1290,8 @@
       "url": "https://icee.jnu.ac.kr/bbs/icee/2798/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='icee.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/icee/2798/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='icee.jnu.ac.kr', port=443): Failed to resolve 'icee.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "포트폴리오 우수작 및 공학수기집 게재 안내",
@@ -1319,7 +1319,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-10",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[접수중] [외부교육] 인터랙티브 AI 반려식물 제작과정 참가자 모집",
@@ -1455,8 +1455,8 @@
       "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='diasporabk21.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/diasporabk21/741/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='diasporabk21.jnu.ac.kr', port=443): Failed to resolve 'diasporabk21.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[신입생 모집] 2027학년도 전기(2차) 일반대학원 신입생 모집(일반전형)",
@@ -1610,6 +1610,20 @@
       "error": null,
       "items": [
         {
+          "title": "「지역개발연구」 한국연구재단 한국학술지인용색인 등재 학술지 재인증",
+          "url": "https://crdcnu.jnuac.kr/bbs/board.php?bo_table=0501&wr_id=184",
+          "date": "2026-12-15",
+          "pinned": true,
+          "author": "",
+          "source": "crdc",
+          "id": "7531b096bc",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-09-08",
+          "is_new": false
+        },
+        {
           "title": "전남대 지역개발연구소 2023 한국연구재단 인문사회연구소 사업 선정",
           "url": "https://crdcnu.jnuac.kr/bbs/board.php?bo_table=0501&wr_id=181",
           "date": "2026-09-18",
@@ -1631,20 +1645,6 @@
           "author": "",
           "source": "crdc",
           "id": "9d1e6fe370",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-09-08",
-          "is_new": false
-        },
-        {
-          "title": "「지역개발연구」 한국연구재단 한국학술지인용색인 등재 학술지 재인증",
-          "url": "https://crdcnu.jnuac.kr/bbs/board.php?bo_table=0501&wr_id=184",
-          "date": "2025-12-15",
-          "pinned": true,
-          "author": "",
-          "source": "crdc",
-          "id": "7531b096bc",
           "category": "notice",
           "hack": false,
           "deadline": null,
@@ -1842,48 +1842,6 @@
       "error": null,
       "items": [
         {
-          "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-          "url": "https://linkareer.com/activity/369648",
-          "date": "",
-          "pinned": false,
-          "author": "서울대학교 ANCHOR 사업단",
-          "deadline": "2026-12-14",
-          "source": "linkareer",
-          "id": "13aff5f4de",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-08",
-          "is_new": false
-        },
-        {
-          "title": "[서울대학교] 소형 자율드론 미션 챌린지 참가팀 모집 공고",
-          "url": "https://linkareer.com/activity/368053",
-          "date": "",
-          "pinned": false,
-          "author": "서울대학교 ANCHOR 사업단",
-          "deadline": "2026-12-14",
-          "source": "linkareer",
-          "id": "1b5b6c1108",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-01",
-          "is_new": false
-        },
-        {
-          "title": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
-          "url": "https://linkareer.com/activity/368357",
-          "date": "",
-          "pinned": false,
-          "author": "선봄(SEONBOM)",
-          "deadline": "2026-12-14",
-          "source": "linkareer",
-          "id": "722c123939",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-02",
-          "is_new": false
-        },
-        {
           "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
           "url": "https://linkareer.com/activity/370690",
           "date": "",
@@ -1965,7 +1923,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-10",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP(~01/04)",
@@ -2022,6 +1980,20 @@
           "hack": false,
           "first_seen": "2026-12-08",
           "is_new": false
+        },
+        {
+          "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+          "url": "https://linkareer.com/activity/371144",
+          "date": "",
+          "pinned": false,
+          "author": "첫선 by 실속플러스",
+          "deadline": "2027-01-31",
+          "source": "linkareer",
+          "id": "4ed8c3ed7b",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-15",
+          "is_new": true
         }
       ]
     },
@@ -2034,20 +2006,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112299",
-          "date": "",
-          "pinned": false,
-          "author": "국토교통부",
-          "deadline": "2026-12-14",
-          "source": "wevity",
-          "id": "5382e3dbd9",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-17",
-          "is_new": false
-        },
         {
           "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112277",
@@ -2074,7 +2032,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-10",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
@@ -2145,7 +2103,7 @@
           "date": "",
           "pinned": false,
           "author": "Creators AI ",
-          "deadline": "2026-12-14",
+          "deadline": "2026-12-15",
           "source": "devpost",
           "id": "97d2b9d805",
           "category": "contest",
@@ -2221,7 +2179,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-10",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "STEM For Tomorrow — AR/VR, Beginner Friendly, Social Good",

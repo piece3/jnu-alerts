@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 12:58",
+  "generated_at": "2026-12-16 18:59",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 164,
+  "total": 166,
   "sources": [
     {
       "key": "ece",
@@ -164,6 +164,20 @@
       "error": null,
       "items": [
         {
+          "title": "2027년 상반기 대한무역투자진흥공사(KOTRA) 해외무역관 현장실습(~12/17)",
+          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1063987/artclView.do",
+          "date": "2026-12-16",
+          "pinned": false,
+          "author": "조은혜",
+          "source": "eng",
+          "id": "94e517d25d",
+          "category": "job",
+          "hack": false,
+          "deadline": "2026-12-17",
+          "first_seen": "2026-12-16",
+          "is_new": true
+        },
+        {
           "title": "2026학년도 대학원 핵심역량 교과·비교과 프로그램 공모전 안내",
           "url": "https://eng.jnu.ac.kr/bbs/eng/993/1063811/artclView.do",
           "date": "2026-12-14",
@@ -287,20 +301,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-11-09",
-          "is_new": false
-        },
-        {
-          "title": "대학원 AI 활용 핵심 교육(온라인) 안내",
-          "url": "https://eng.jnu.ac.kr/bbs/eng/993/1059815/artclView.do",
-          "date": "2026-11-03",
-          "pinned": false,
-          "author": "김현희",
-          "source": "eng",
-          "id": "69a903912c",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-11-04",
           "is_new": false
         }
       ]
@@ -839,6 +839,20 @@
           "deadline": null,
           "first_seen": "2026-11-05",
           "is_new": false
+        },
+        {
+          "title": "New",
+          "url": "https://sojoong.kr/notice/notice-board/?uid=1097&mod=document",
+          "date": "2026-12-16",
+          "pinned": false,
+          "author": "",
+          "source": "sojoong",
+          "id": "098166e29b",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-16",
+          "is_new": true
         }
       ]
     },
@@ -2112,20 +2126,6 @@
       "error": null,
       "items": [
         {
-          "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!) — Beginner Friendly, Machine Learning/AI, Social Good",
-          "url": "https://ml-build-challenge-4.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "ML Empowerment Foundation",
-          "deadline": "2026-12-16",
-          "source": "devpost",
-          "id": "5f2a38db9d",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-01",
-          "is_new": false
-        },
-        {
           "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
           "url": "https://creators-ai-winter-challenge.devpost.com/",
           "date": "",
@@ -2210,6 +2210,20 @@
           "is_new": false
         },
         {
+          "title": "Hackstead: Winterfest — Beginner Friendly, Machine Learning/AI",
+          "url": "https://hackstead.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackstead",
+          "deadline": "2026-12-20",
+          "source": "devpost",
+          "id": "f75f05dd11",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-16",
+          "is_new": true
+        },
+        {
           "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
           "url": "https://arbiter-hacks-v1.devpost.com/",
           "date": "",
@@ -2278,6 +2292,20 @@
           "hack": true,
           "first_seen": "2026-11-09",
           "is_new": false
+        },
+        {
+          "title": "AI for Humanity — AR/VR, Beginner Friendly, Design",
+          "url": "https://ai-for-humanity.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-27",
+          "source": "devpost",
+          "id": "353e6d53e6",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-16",
+          "is_new": true
         },
         {
           "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",

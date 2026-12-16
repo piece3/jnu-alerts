@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 18:59",
+  "generated_at": "2026-12-17 04:10",
   "schedule": "매일 08시·18시 자동 갱신",
   "total": 166,
   "sources": [
@@ -1129,7 +1129,7 @@
           "is_new": false
         },
         {
-          "title": "2026년 한국전자통신연구원(ETRI) 견학 (★선착순 모집★)",
+          "title": "2026년 한국전자통신연구원(ETRI) 견학",
           "url": "https://jnu.nccoss.kr/www/notice/view/390?bd=notice&page=1",
           "date": "2026-11-11",
           "pinned": false,
@@ -1898,20 +1898,6 @@
           "is_new": false
         },
         {
-          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
-          "url": "https://linkareer.com/activity/358358",
-          "date": "",
-          "pinned": false,
-          "author": "중앙대학교",
-          "deadline": "2026-12-31",
-          "source": "linkareer",
-          "id": "a63734c349",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-12",
-          "is_new": true
-        },
-        {
           "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
           "url": "https://linkareer.com/activity/370697",
           "date": "",
@@ -1996,6 +1982,20 @@
           "is_new": false
         },
         {
+          "title": "제 1회 에임무비 AI 영화 공모전",
+          "url": "https://linkareer.com/activity/371727",
+          "date": "",
+          "pinned": false,
+          "author": "에임무비",
+          "deadline": "2027-01-10",
+          "source": "linkareer",
+          "id": "6be9be8348",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-17",
+          "is_new": true
+        },
+        {
           "title": "한국인공지능올림피아드 (KOAI) 2027",
           "url": "https://linkareer.com/activity/369701",
           "date": "",
@@ -2040,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2054,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2068,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2082,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2096,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2193,7 +2193,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-12",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AccessED Hacks — Beginner Friendly, Education, Social Good",
@@ -2473,7 +2473,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-12",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Teens in AI Global Challenge 2027 — Databases, Web, Beginner Friendly",

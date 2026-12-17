@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17 04:10",
+  "generated_at": "2026-12-17 11:55",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 166,
+  "total": 167,
   "sources": [
     {
       "key": "ece",
@@ -12,6 +12,20 @@
       "stale": false,
       "error": null,
       "items": [
+        {
+          "title": "[일반] 2026학년도 동계방학 셔틀버스(광주↔여수캠퍼스) 운행 계획 안내",
+          "url": "https://ece.jnu.ac.kr/bbs/ece/2770/1064082/artclView.do",
+          "date": "2026-12-17",
+          "pinned": false,
+          "author": "전자통신공학과",
+          "source": "ece",
+          "id": "b07f992685",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-17",
+          "is_new": true
+        },
         {
           "title": "[강좌] 전남대 반도체특성화대학사업단 2026학년도 하반기 반도체 특강 안내",
           "url": "https://ece.jnu.ac.kr/bbs/ece/2770/1055609/artclView.do",
@@ -133,20 +147,6 @@
           "source": "ece",
           "id": "f8908f18f2",
           "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-09-08",
-          "is_new": false
-        },
-        {
-          "title": "[장학]2025학년도 공학대학 취업역량강화를 위한 응시료 지원 안내",
-          "url": "https://ece.jnu.ac.kr/bbs/ece/2770/932324/artclView.do",
-          "date": "2025-08-20",
-          "pinned": false,
-          "author": "전자통신공학과",
-          "source": "ece",
-          "id": "435ff55ad6",
-          "category": "job",
           "hack": false,
           "deadline": null,
           "first_seen": "2026-09-08",
@@ -1992,6 +1992,20 @@
           "id": "6be9be8348",
           "category": "contest",
           "hack": false,
+          "first_seen": "2026-12-17",
+          "is_new": true
+        },
+        {
+          "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+          "url": "https://linkareer.com/activity/371394",
+          "date": "",
+          "pinned": false,
+          "author": "키움증권",
+          "deadline": "2027-01-22",
+          "source": "linkareer",
+          "id": "68224f53d7",
+          "category": "contest",
+          "hack": true,
           "first_seen": "2026-12-17",
           "is_new": true
         },

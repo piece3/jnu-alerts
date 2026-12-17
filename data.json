@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17 11:55",
+  "generated_at": "2026-12-18 00:25",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 167,
+  "total": 166,
   "sources": [
     {
       "key": "ece",
@@ -201,7 +201,7 @@
           "id": "958b8e94ce",
           "category": "notice",
           "hack": false,
-          "deadline": "2026-12-16",
+          "deadline": null,
           "first_seen": "2026-12-08",
           "is_new": false
         },
@@ -839,20 +839,6 @@
           "deadline": null,
           "first_seen": "2026-11-05",
           "is_new": false
-        },
-        {
-          "title": "New",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1097&mod=document",
-          "date": "2026-12-16",
-          "pinned": false,
-          "author": "",
-          "source": "sojoong",
-          "id": "098166e29b",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-16",
-          "is_new": true
         }
       ]
     },
@@ -2116,6 +2102,20 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-13",
+          "is_new": false
+        },
+        {
+          "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112961",
+          "date": "",
+          "pinned": false,
+          "author": "(주)딥엑스",
+          "deadline": "2027-01-09",
+          "source": "wevity",
+          "id": "b8f9ed2326",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-18",
           "is_new": true
         }
       ]
@@ -2140,20 +2140,6 @@
       "error": null,
       "items": [
         {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-17",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-16",
-          "is_new": true
-        },
-        {
           "title": "AI Agents for Founders Challenge — HETIC 2026 — Low/No Code, Machine Learning/AI, Productivity",
           "url": "https://ai-agents-founders-hetic-26.devpost.com/",
           "date": "",
@@ -2166,6 +2152,20 @@
           "hack": true,
           "first_seen": "2026-11-05",
           "is_new": false
+        },
+        {
+          "title": "Hack4Service: AcessHack — Design, Education, Health",
+          "url": "https://hack4service-neurohack.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hack4Service",
+          "deadline": "2026-12-18",
+          "source": "devpost",
+          "id": "140bccfd38",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-18",
+          "is_new": true
         },
         {
           "title": "Innovate for Impact — AR/VR, Beginner Friendly, Education",
@@ -2308,20 +2308,6 @@
           "is_new": false
         },
         {
-          "title": "AI for Humanity — AR/VR, Beginner Friendly, Design",
-          "url": "https://ai-for-humanity.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "353e6d53e6",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-16",
-          "is_new": true
-        },
-        {
           "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",
           "url": "https://constructed-2026.devpost.com/",
           "date": "",
@@ -2333,7 +2319,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-13",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "HackTheFashion Global'26 — AR/VR, Beginner Friendly, Machine Learning/AI",

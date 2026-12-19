@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19 10:51",
+  "generated_at": "2026-12-19 23:44",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 167,
+  "total": 166,
   "sources": [
     {
       "key": "ece",
@@ -839,20 +839,6 @@
           "deadline": null,
           "first_seen": "2026-11-05",
           "is_new": false
-        },
-        {
-          "title": "New",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1100&mod=document",
-          "date": "2026-12-18",
-          "pinned": false,
-          "author": "",
-          "source": "sojoong",
-          "id": "0ec2b904e8",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-19",
-          "is_new": true
         }
       ]
     },
@@ -2040,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2054,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2068,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2082,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2096,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2110,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-26",
+          "deadline": "2027-02-25",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2140,34 +2126,6 @@
       "error": null,
       "items": [
         {
-          "title": "Ryze Hacks 2026 — Education, Beginner Friendly, Productivity",
-          "url": "https://ryzehacks.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "ryze",
-          "deadline": "2026-12-19",
-          "source": "devpost",
-          "id": "f6299994d6",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-10",
-          "is_new": false
-        },
-        {
-          "title": "STEM For Tomorrow — AR/VR, Beginner Friendly, Social Good",
-          "url": "https://stem-for-tomorrow.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-19",
-          "source": "devpost",
-          "id": "364354cf3f",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-12",
-          "is_new": false
-        },
-        {
           "title": "AccessED Hacks — Beginner Friendly, Education, Social Good",
           "url": "https://accessed-hacks.devpost.com/",
           "date": "",
@@ -2180,6 +2138,20 @@
           "hack": true,
           "first_seen": "2026-12-07",
           "is_new": false
+        },
+        {
+          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Creators AI ",
+          "deadline": "2026-12-20",
+          "source": "devpost",
+          "id": "97d2b9d805",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-19",
+          "is_new": true
         },
         {
           "title": "Hackstead: Winterfest — Beginner Friendly, Machine Learning/AI",
@@ -2208,6 +2180,20 @@
           "hack": true,
           "first_seen": "2026-12-19",
           "is_new": true
+        },
+        {
+          "title": "STEM For Tomorrow — AR/VR, Beginner Friendly, Social Good",
+          "url": "https://stem-for-tomorrow.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-20",
+          "source": "devpost",
+          "id": "364354cf3f",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-12",
+          "is_new": false
         },
         {
           "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",

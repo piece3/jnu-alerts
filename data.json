@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19 00:24",
+  "generated_at": "2026-12-19 10:51",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 164,
+  "total": 167,
   "sources": [
     {
       "key": "ece",
@@ -462,8 +462,8 @@
       "url": "https://www.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?boardID=5",
       "kind": "jnu",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Read timed out. (read timeout=25)",
       "items": [
         {
           "title": "[학사안내] 2027학년도 1학기 일반대학원 전과 공고",
@@ -2196,6 +2196,20 @@
           "is_new": true
         },
         {
+          "title": "OVO Hack 48 — Beginner Friendly, Machine Learning/AI, Productivity",
+          "url": "https://ovo-hack-48.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Ovo Talent",
+          "deadline": "2026-12-20",
+          "source": "devpost",
+          "id": "c1f09f9f6b",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-19",
+          "is_new": true
+        },
+        {
           "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
           "url": "https://arbiter-hacks-v1.devpost.com/",
           "date": "",
@@ -2236,6 +2250,20 @@
           "hack": true,
           "first_seen": "2026-12-11",
           "is_new": false
+        },
+        {
+          "title": "Inceptrix 3.0 — Beginner Friendly, Education, Web",
+          "url": "https://inceptrix-hackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Tech Council - Jain Univeristy",
+          "deadline": "2026-12-24",
+          "source": "devpost",
+          "id": "2ad4a68fb1",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-19",
+          "is_new": true
         },
         {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
@@ -2460,6 +2488,20 @@
           "hack": true,
           "first_seen": "2026-12-08",
           "is_new": false
+        },
+        {
+          "title": "Nebius AI Builder Hackathon — Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
+          "url": "https://nebiusaibuilderhackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "nebius",
+          "deadline": "2027-03-11",
+          "source": "devpost",
+          "id": "1984b36e3f",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-19",
+          "is_new": true
         }
       ]
     }

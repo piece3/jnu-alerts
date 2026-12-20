@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 10:30",
+  "generated_at": "2026-12-20 23:54",
   "schedule": "매일 08시·18시 자동 갱신",
   "total": 166,
   "sources": [
@@ -1455,8 +1455,8 @@
       "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='diasporabk21.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/diasporabk21/741/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='diasporabk21.jnu.ac.kr', port=443): Failed to resolve 'diasporabk21.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "[신입생 모집] 2027학년도 전기(2차) 일반대학원 신입생 모집(일반전형)",
@@ -2026,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2040,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2054,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-20",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2068,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2082,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2096,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-26",
+          "deadline": "2027-02-25",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2154,6 +2154,20 @@
           "is_new": true
         },
         {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-20",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-20",
+          "is_new": true
+        },
+        {
           "title": "Hackstead: Winterfest — Beginner Friendly, Machine Learning/AI",
           "url": "https://hackstead.devpost.com/",
           "date": "",
@@ -2165,48 +2179,6 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-16",
-          "is_new": true
-        },
-        {
-          "title": "OVO Hack 48 — Beginner Friendly, Machine Learning/AI, Productivity",
-          "url": "https://ovo-hack-48.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Ovo Talent",
-          "deadline": "2026-12-20",
-          "source": "devpost",
-          "id": "c1f09f9f6b",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-19",
-          "is_new": true
-        },
-        {
-          "title": "STEM For Tomorrow — AR/VR, Beginner Friendly, Social Good",
-          "url": "https://stem-for-tomorrow.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-20",
-          "source": "devpost",
-          "id": "364354cf3f",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-12",
-          "is_new": false
-        },
-        {
-          "title": "STEM2Connect AI Hackathon — Beginner Friendly, Education, Web",
-          "url": "https://stem2connect-online-hackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "STEM2Connect",
-          "deadline": "2026-12-20",
-          "source": "devpost",
-          "id": "e101467911",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-20",
           "is_new": true
         },
         {
@@ -2252,6 +2224,20 @@
           "is_new": false
         },
         {
+          "title": "Inceptrix 3.0 — Beginner Friendly, Education, Web",
+          "url": "https://inceptrix-hackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Tech Council - Jain Univeristy",
+          "deadline": "2026-12-24",
+          "source": "devpost",
+          "id": "2ad4a68fb1",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-20",
+          "is_new": true
+        },
+        {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
           "url": "https://slayy-hacks.devpost.com/",
           "date": "",
@@ -2278,6 +2264,20 @@
           "hack": true,
           "first_seen": "2026-11-09",
           "is_new": false
+        },
+        {
+          "title": "AI for Humanity — AR/VR, Beginner Friendly, Design",
+          "url": "https://ai-for-humanity.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-27",
+          "source": "devpost",
+          "id": "353e6d53e6",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-20",
+          "is_new": true
         },
         {
           "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",

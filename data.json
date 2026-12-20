@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 23:44",
+  "generated_at": "2026-12-20 10:30",
   "schedule": "매일 08시·18시 자동 갱신",
   "total": 166,
   "sources": [
@@ -189,7 +189,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-15",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "온라인 직무부트캠프 - 반도체 설비기술, 제약/바이오(~12/16)",
@@ -877,7 +877,7 @@
           "hack": false,
           "deadline": "2026-12-22",
           "first_seen": "2026-12-15",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(12/16~12/23)",
@@ -2007,7 +2007,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-15",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -2026,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "saaskr",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "b78212a6c4",
           "category": "contest",
@@ -2040,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "한국원자력협력재단",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "abe6cf7c27",
           "category": "contest",
@@ -2054,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "wevity",
           "id": "75f2ecc9ee",
           "category": "contest",
@@ -2068,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2082,7 +2082,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2096,7 +2096,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-25",
+          "deadline": "2027-02-26",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2196,6 +2196,20 @@
           "is_new": false
         },
         {
+          "title": "STEM2Connect AI Hackathon — Beginner Friendly, Education, Web",
+          "url": "https://stem2connect-online-hackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "STEM2Connect",
+          "deadline": "2026-12-20",
+          "source": "devpost",
+          "id": "e101467911",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-20",
+          "is_new": true
+        },
+        {
           "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
           "url": "https://arbiter-hacks-v1.devpost.com/",
           "date": "",
@@ -2238,20 +2252,6 @@
           "is_new": false
         },
         {
-          "title": "Inceptrix 3.0 — Beginner Friendly, Education, Web",
-          "url": "https://inceptrix-hackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Tech Council - Jain Univeristy",
-          "deadline": "2026-12-24",
-          "source": "devpost",
-          "id": "2ad4a68fb1",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-19",
-          "is_new": true
-        },
-        {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
           "url": "https://slayy-hacks.devpost.com/",
           "date": "",
@@ -2278,20 +2278,6 @@
           "hack": true,
           "first_seen": "2026-11-09",
           "is_new": false
-        },
-        {
-          "title": "AI for Humanity — AR/VR, Beginner Friendly, Design",
-          "url": "https://ai-for-humanity.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "353e6d53e6",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-19",
-          "is_new": true
         },
         {
           "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",
@@ -2418,6 +2404,20 @@
           "hack": true,
           "first_seen": "2026-12-14",
           "is_new": false
+        },
+        {
+          "title": "Cosmo Hacks 2026 — Beginner Friendly, Open Ended, Education",
+          "url": "https://cosmohacks.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Cosmo Hacks",
+          "deadline": "2027-01-18",
+          "source": "devpost",
+          "id": "4f9693ce2d",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-20",
+          "is_new": true
         },
         {
           "title": "Twilio Voice AI Hackathon — Machine Learning/AI, Communication, Voice skills",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20 23:54",
+  "generated_at": "2026-12-21 10:39",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 166,
+  "total": 164,
   "sources": [
     {
       "key": "ece",
@@ -175,7 +175,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-16",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026학년도 대학원 핵심역량 교과·비교과 프로그램 공모전 안내",
@@ -1084,7 +1084,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-16",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「차세대통신×제조 창의 아이디어 캠프」참가학생 모집 (모집 마감)",
@@ -1455,8 +1455,8 @@
       "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='diasporabk21.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/diasporabk21/741/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='diasporabk21.jnu.ac.kr', port=443): Failed to resolve 'diasporabk21.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[신입생 모집] 2027학년도 전기(2차) 일반대학원 신입생 모집(일반전형)",
@@ -1606,8 +1606,8 @@
       "url": "https://crdcnu.jnuac.kr/bbs/board.php?bo_table=0501",
       "kind": "gnuboard",
       "group": "jnu",
-      "stale": false,
-      "error": null,
+      "stale": true,
+      "error": "ConnectionError: HTTPSConnectionPool(host='crdcnu.jnuac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=0501 (Caused by NameResolutionError(\"HTTPSConnection(host='crdcnu.jnuac.kr', port=443): Failed to resolve 'crdcnu.jnuac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
       "items": [
         {
           "title": "「지역개발연구」 한국연구재단 한국학술지인용색인 등재 학술지 재인증",
@@ -1856,6 +1856,20 @@
           "is_new": false
         },
         {
+          "title": "제 3회 스마트그리드 아이디어 공모전",
+          "url": "https://linkareer.com/activity/365700",
+          "date": "",
+          "pinned": false,
+          "author": "한국스마트그리드협회",
+          "deadline": "2026-12-24",
+          "source": "linkareer",
+          "id": "e1bee1b819",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-21",
+          "is_new": true
+        },
+        {
           "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
           "url": "https://linkareer.com/activity/370690",
           "date": "",
@@ -1923,7 +1937,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-16",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "「AI Co-Scientist Challenge Korea 2027」 대회",
@@ -2021,54 +2035,12 @@
       "error": null,
       "items": [
         {
-          "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112277",
-          "date": "",
-          "pinned": false,
-          "author": "saaskr",
-          "deadline": "2026-12-20",
-          "source": "wevity",
-          "id": "b78212a6c4",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-13",
-          "is_new": false
-        },
-        {
-          "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112815",
-          "date": "",
-          "pinned": false,
-          "author": "한국원자력협력재단",
-          "deadline": "2026-12-20",
-          "source": "wevity",
-          "id": "abe6cf7c27",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-10",
-          "is_new": false
-        },
-        {
-          "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112285",
-          "date": "",
-          "pinned": false,
-          "author": "세종사이버대학교",
-          "deadline": "2026-12-20",
-          "source": "wevity",
-          "id": "75f2ecc9ee",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-11",
-          "is_new": false
-        },
-        {
           "title": "2026 AI 플레이 콘텐츠 제작 공모전",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2082,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2096,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-25",
+          "deadline": "2027-02-26",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2126,17 +2098,17 @@
       "error": null,
       "items": [
         {
-          "title": "AccessED Hacks — Beginner Friendly, Education, Social Good",
-          "url": "https://accessed-hacks.devpost.com/",
+          "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
+          "url": "https://arbiter-hacks-v1.devpost.com/",
           "date": "",
           "pinned": false,
-          "author": "AccessEDnpo",
-          "deadline": "2026-12-20",
+          "author": "Arbiter ",
+          "deadline": "2026-12-21",
           "source": "devpost",
-          "id": "bac85f4ba9",
+          "id": "b76e93ea2b",
           "category": "contest",
           "hack": true,
-          "first_seen": "2026-12-07",
+          "first_seen": "2026-10-27",
           "is_new": false
         },
         {
@@ -2145,7 +2117,7 @@
           "date": "",
           "pinned": false,
           "author": "Creators AI ",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "devpost",
           "id": "97d2b9d805",
           "category": "contest",
@@ -2159,41 +2131,13 @@
           "date": "",
           "pinned": false,
           "author": "Hackspire AI",
-          "deadline": "2026-12-20",
+          "deadline": "2026-12-21",
           "source": "devpost",
           "id": "e9321870c2",
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
           "is_new": true
-        },
-        {
-          "title": "Hackstead: Winterfest — Beginner Friendly, Machine Learning/AI",
-          "url": "https://hackstead.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackstead",
-          "deadline": "2026-12-20",
-          "source": "devpost",
-          "id": "f75f05dd11",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-16",
-          "is_new": true
-        },
-        {
-          "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
-          "url": "https://arbiter-hacks-v1.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Arbiter ",
-          "deadline": "2026-12-21",
-          "source": "devpost",
-          "id": "b76e93ea2b",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-10-27",
-          "is_new": false
         },
         {
           "title": "Codegeist 2026: Build with context. Ship with confidence. — Machine Learning/AI, Enterprise, Productivity",
@@ -2277,6 +2221,34 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
+          "is_new": true
+        },
+        {
+          "title": "ForgeHacks December 2026 — Beginner Friendly, Machine Learning/AI, Social Good",
+          "url": "https://forgehacks-december-2026.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "ForgeHacks",
+          "deadline": "2026-12-27",
+          "source": "devpost",
+          "id": "d0867733b9",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-21",
+          "is_new": true
+        },
+        {
+          "title": "UrbanForge: Engineering Tomorrow's Cities — AR/VR, Design, Education",
+          "url": "https://urbanforge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-28",
+          "source": "devpost",
+          "id": "044911ca10",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-21",
           "is_new": true
         },
         {

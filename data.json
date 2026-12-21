@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21 10:39",
+  "generated_at": "2026-12-22 03:15",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 164,
+  "total": 163,
   "sources": [
     {
       "key": "ece",
@@ -24,7 +24,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-17",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[강좌] 전남대 반도체특성화대학사업단 2026학년도 하반기 반도체 특강 안내",
@@ -894,20 +894,6 @@
           "is_new": false
         },
         {
-          "title": "COSS사업 참여학생 수기 공모전 안내(~12/20까지)",
-          "url": "https://aicoss.ac.kr/www/notice/view/4142?bd=notice&page=1",
-          "date": "2026-12-10",
-          "pinned": true,
-          "author": "",
-          "source": "aicoss",
-          "id": "421cbe167a",
-          "category": "contest",
-          "hack": false,
-          "deadline": "2026-12-20",
-          "first_seen": "2026-12-10",
-          "is_new": false
-        },
-        {
           "title": "2026년도 11월호 AICOSS 레터",
           "url": "https://aicoss.ac.kr/www/notice/view/4137?bd=notice&page=1",
           "date": "2026-12-03",
@@ -933,6 +919,20 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-10-31",
+          "is_new": false
+        },
+        {
+          "title": "COSS사업 참여학생 수기 공모전 안내(~12/20까지)",
+          "url": "https://aicoss.ac.kr/www/notice/view/4142?bd=notice&page=1",
+          "date": "2026-12-10",
+          "pinned": false,
+          "author": "",
+          "source": "aicoss",
+          "id": "421cbe167a",
+          "category": "contest",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-10",
           "is_new": false
         },
         {
@@ -1308,6 +1308,20 @@
           "is_new": false
         },
         {
+          "title": "[외부교육] [모집중] 2027년 AI 활용 팀 프로젝트 캠프 참가자 모집",
+          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1064307/artclView.do",
+          "date": "2026-12-21",
+          "pinned": false,
+          "author": "공학교육혁신센터",
+          "source": "icee",
+          "id": "3240838421",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-22",
+          "is_new": true
+        },
+        {
           "title": "[접수마감] 데이터 분석 · 예측 모델링 및 AI 활용 웹앱 개발 참가자 모집",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1063431/artclView.do",
           "date": "2026-12-09",
@@ -1427,20 +1441,6 @@
           "author": "공학교육혁신센터",
           "source": "icee",
           "id": "3193b4ce44",
-          "category": "contest",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-27",
-          "is_new": false
-        },
-        {
-          "title": "[접수마감] 2026 기초창의설계 경진대회(2학기) 개최 안내",
-          "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1058683/artclView.do",
-          "date": "2026-10-26",
-          "pinned": false,
-          "author": "공학교육혁신센터",
-          "source": "icee",
-          "id": "cf0783ccd1",
           "category": "contest",
           "hack": false,
           "deadline": null,
@@ -1606,8 +1606,8 @@
       "url": "https://crdcnu.jnuac.kr/bbs/board.php?bo_table=0501",
       "kind": "gnuboard",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='crdcnu.jnuac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=0501 (Caused by NameResolutionError(\"HTTPSConnection(host='crdcnu.jnuac.kr', port=443): Failed to resolve 'crdcnu.jnuac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "「지역개발연구」 한국연구재단 한국학술지인용색인 등재 학술지 재인증",
@@ -1842,20 +1842,6 @@
       "error": null,
       "items": [
         {
-          "title": "2026 LangChain Personal Agent Hackathon",
-          "url": "https://linkareer.com/activity/369171",
-          "date": "",
-          "pinned": false,
-          "author": "(주)인공지능팩토리",
-          "deadline": "2026-12-21",
-          "source": "linkareer",
-          "id": "faf73898d4",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-04",
-          "is_new": false
-        },
-        {
           "title": "제 3회 스마트그리드 아이디어 공모전",
           "url": "https://linkareer.com/activity/365700",
           "date": "",
@@ -1979,7 +1965,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-17",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
@@ -1993,7 +1979,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-17",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "한국인공지능올림피아드 (KOAI) 2027",
@@ -2098,17 +2084,17 @@
       "error": null,
       "items": [
         {
-          "title": "Arbiter Hacks V1 — Beginner Friendly, Machine Learning/AI, Open Ended",
-          "url": "https://arbiter-hacks-v1.devpost.com/",
+          "title": "Codegeist 2026: Build with context. Ship with confidence. — Machine Learning/AI, Enterprise, Productivity",
+          "url": "https://codegeist2026.devpost.com/",
           "date": "",
           "pinned": false,
-          "author": "Arbiter ",
-          "deadline": "2026-12-21",
+          "author": "Atlassian",
+          "deadline": "2026-12-22",
           "source": "devpost",
-          "id": "b76e93ea2b",
+          "id": "1c0a6ce929",
           "category": "contest",
           "hack": true,
-          "first_seen": "2026-10-27",
+          "first_seen": "2026-10-28",
           "is_new": false
         },
         {
@@ -2117,7 +2103,7 @@
           "date": "",
           "pinned": false,
           "author": "Creators AI ",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-22",
           "source": "devpost",
           "id": "97d2b9d805",
           "category": "contest",
@@ -2131,27 +2117,13 @@
           "date": "",
           "pinned": false,
           "author": "Hackspire AI",
-          "deadline": "2026-12-21",
+          "deadline": "2026-12-22",
           "source": "devpost",
           "id": "e9321870c2",
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
           "is_new": true
-        },
-        {
-          "title": "Codegeist 2026: Build with context. Ship with confidence. — Machine Learning/AI, Enterprise, Productivity",
-          "url": "https://codegeist2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Atlassian",
-          "deadline": "2026-12-22",
-          "source": "devpost",
-          "id": "1c0a6ce929",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-10-28",
-          "is_new": false
         },
         {
           "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
@@ -2235,6 +2207,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-21",
+          "is_new": true
+        },
+        {
+          "title": "Global FinTech Innovation Challenge 2026 — Beginner Friendly, Fintech, Machine Learning/AI",
+          "url": "https://global-fintech-2026.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-27",
+          "source": "devpost",
+          "id": "ffe5b13ed3",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-22",
           "is_new": true
         },
         {

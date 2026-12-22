@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 03:15",
+  "generated_at": "2026-12-22 12:36",
   "schedule": "매일 08시·18시 자동 갱신",
   "total": 163,
   "sources": [
@@ -2026,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2040,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2054,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-26",
+          "deadline": "2027-02-25",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22 12:36",
+  "generated_at": "2026-12-23 01:14",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 163,
+  "total": 161,
   "sources": [
     {
       "key": "ece",
@@ -2021,12 +2021,26 @@
       "error": null,
       "items": [
         {
+          "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼 (기간연장)",
+          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112810",
+          "date": "",
+          "pinned": false,
+          "author": "베이글코드",
+          "deadline": "2026-12-28",
+          "source": "wevity",
+          "id": "d34dbe24e1",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-23",
+          "is_new": true
+        },
+        {
           "title": "2026 AI 플레이 콘텐츠 제작 공모전",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2040,7 +2054,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2054,7 +2068,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-25",
+          "deadline": "2027-02-26",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2083,48 +2097,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "Codegeist 2026: Build with context. Ship with confidence. — Machine Learning/AI, Enterprise, Productivity",
-          "url": "https://codegeist2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Atlassian",
-          "deadline": "2026-12-22",
-          "source": "devpost",
-          "id": "1c0a6ce929",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-10-28",
-          "is_new": false
-        },
-        {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-22",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-19",
-          "is_new": true
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-22",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-20",
-          "is_new": true
-        },
         {
           "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
           "url": "https://frontier26.devpost.com/",
@@ -2182,7 +2154,7 @@
           "is_new": false
         },
         {
-          "title": "AI for Humanity — AR/VR, Beginner Friendly, Design",
+          "title": "AI for Humanity — Beginner Friendly, Machine Learning/AI, Social Good",
           "url": "https://ai-for-humanity.devpost.com/",
           "date": "",
           "pinned": false,
@@ -2221,20 +2193,6 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-22",
-          "is_new": true
-        },
-        {
-          "title": "UrbanForge: Engineering Tomorrow's Cities — AR/VR, Design, Education",
-          "url": "https://urbanforge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-28",
-          "source": "devpost",
-          "id": "044911ca10",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-21",
           "is_new": true
         },
         {
@@ -2375,6 +2333,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
+          "is_new": true
+        },
+        {
+          "title": "Learn AR with SPECS — AR/VR, Machine Learning/AI, Design",
+          "url": "https://learn-specs.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Devpost",
+          "deadline": "2027-01-25",
+          "source": "devpost",
+          "id": "10eeda86a0",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-23",
           "is_new": true
         },
         {

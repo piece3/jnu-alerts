@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23 01:14",
+  "generated_at": "2026-12-23 11:59",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 161,
+  "total": 164,
   "sources": [
     {
       "key": "ece",
@@ -2098,6 +2098,34 @@
       "error": null,
       "items": [
         {
+          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Creators AI ",
+          "deadline": "2026-12-23",
+          "source": "devpost",
+          "id": "97d2b9d805",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-23",
+          "is_new": true
+        },
+        {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-23",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-23",
+          "is_new": true
+        },
+        {
           "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
           "url": "https://frontier26.devpost.com/",
           "date": "",
@@ -2193,6 +2221,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-22",
+          "is_new": true
+        },
+        {
+          "title": "UrbanForge: Engineering Tomorrow's Cities — Beginner Friendly, Machine Learning/AI, Social Good",
+          "url": "https://urbanforge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-28",
+          "source": "devpost",
+          "id": "044911ca10",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-23",
           "is_new": true
         },
         {

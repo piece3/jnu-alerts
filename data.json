@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23 11:59",
+  "generated_at": "2026-12-24 01:02",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 164,
+  "total": 162,
   "sources": [
     {
       "key": "ece",
@@ -863,7 +863,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-19",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AICOSS 자율주행 경진대회 참여 안내(~12/22까지)",
@@ -875,7 +875,7 @@
           "id": "fb14a6dc4d",
           "category": "contest",
           "hack": false,
-          "deadline": "2026-12-22",
+          "deadline": null,
           "first_seen": "2026-12-15",
           "is_new": false
         },
@@ -1308,7 +1308,7 @@
           "is_new": false
         },
         {
-          "title": "[외부교육] [모집중] 2027년 AI 활용 팀 프로젝트 캠프 참가자 모집",
+          "title": "[외부교육] [모집마감] 2027년 AI 활용 팀 프로젝트 캠프 참가자 모집",
           "url": "https://icee.jnu.ac.kr/bbs/icee/2798/1064307/artclView.do",
           "date": "2026-12-21",
           "pinned": false,
@@ -1842,6 +1842,20 @@
       "error": null,
       "items": [
         {
+          "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
+          "url": "https://linkareer.com/activity/365130",
+          "date": "",
+          "pinned": false,
+          "author": "비디에이아이(BDAI)",
+          "deadline": "2026-12-24",
+          "source": "linkareer",
+          "id": "fdd5321bfc",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-24",
+          "is_new": true
+        },
+        {
           "title": "제 3회 스마트그리드 아이디어 공모전",
           "url": "https://linkareer.com/activity/365700",
           "date": "",
@@ -1951,7 +1965,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-19",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "제 1회 에임무비 AI 영화 공모전",
@@ -1964,20 +1978,6 @@
           "id": "6be9be8348",
           "category": "contest",
           "hack": false,
-          "first_seen": "2026-12-17",
-          "is_new": false
-        },
-        {
-          "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
-          "url": "https://linkareer.com/activity/371394",
-          "date": "",
-          "pinned": false,
-          "author": "키움증권",
-          "deadline": "2027-01-22",
-          "source": "linkareer",
-          "id": "68224f53d7",
-          "category": "contest",
-          "hack": true,
           "first_seen": "2026-12-17",
           "is_new": false
         },
@@ -2074,7 +2074,7 @@
           "category": "contest",
           "hack": false,
           "first_seen": "2026-12-19",
-          "is_new": true
+          "is_new": false
         }
       ]
     },
@@ -2097,34 +2097,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-23",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-23",
-          "is_new": true
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-23",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-23",
-          "is_new": true
-        },
         {
           "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
           "url": "https://frontier26.devpost.com/",
@@ -2459,7 +2431,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-19",
-          "is_new": true
+          "is_new": false
         }
       ]
     }

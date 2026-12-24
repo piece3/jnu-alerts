@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24 01:02",
+  "generated_at": "2026-12-24 11:57",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 162,
+  "total": 164,
   "sources": [
     {
       "key": "ece",
@@ -1842,20 +1842,6 @@
       "error": null,
       "items": [
         {
-          "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-          "url": "https://linkareer.com/activity/365130",
-          "date": "",
-          "pinned": false,
-          "author": "비디에이아이(BDAI)",
-          "deadline": "2026-12-24",
-          "source": "linkareer",
-          "id": "fdd5321bfc",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-24",
-          "is_new": true
-        },
-        {
           "title": "제 3회 스마트그리드 아이디어 공모전",
           "url": "https://linkareer.com/activity/365700",
           "date": "",
@@ -1966,6 +1952,20 @@
           "hack": false,
           "first_seen": "2026-12-19",
           "is_new": false
+        },
+        {
+          "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+          "url": "https://linkareer.com/activity/373390",
+          "date": "",
+          "pinned": false,
+          "author": "makeitall",
+          "deadline": "2027-01-10",
+          "source": "linkareer",
+          "id": "b089d24e76",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-24",
+          "is_new": true
         },
         {
           "title": "제 1회 에임무비 AI 영화 공모전",
@@ -2097,6 +2097,34 @@
       "stale": false,
       "error": null,
       "items": [
+        {
+          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Creators AI ",
+          "deadline": "2026-12-24",
+          "source": "devpost",
+          "id": "97d2b9d805",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-24",
+          "is_new": true
+        },
+        {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-24",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-24",
+          "is_new": true
+        },
         {
           "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
           "url": "https://frontier26.devpost.com/",

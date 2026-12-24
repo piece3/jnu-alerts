@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24 11:57",
+  "generated_at": "2026-12-25 00:57",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 164,
+  "total": 160,
   "sources": [
     {
       "key": "ece",
@@ -889,7 +889,7 @@
           "id": "e1328aa978",
           "category": "academic",
           "hack": false,
-          "deadline": "2026-12-23",
+          "deadline": null,
           "first_seen": "2026-12-11",
           "is_new": false
         },
@@ -1842,20 +1842,6 @@
       "error": null,
       "items": [
         {
-          "title": "제 3회 스마트그리드 아이디어 공모전",
-          "url": "https://linkareer.com/activity/365700",
-          "date": "",
-          "pinned": false,
-          "author": "한국스마트그리드협회",
-          "deadline": "2026-12-24",
-          "source": "linkareer",
-          "id": "e1bee1b819",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-21",
-          "is_new": true
-        },
-        {
           "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
           "url": "https://linkareer.com/activity/370690",
           "date": "",
@@ -2098,62 +2084,6 @@
       "error": null,
       "items": [
         {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-24",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-24",
-          "is_new": true
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-24",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-24",
-          "is_new": true
-        },
-        {
-          "title": "FRONTIER//26 — Machine Learning/AI, Beginner Friendly, Low/No Code",
-          "url": "https://frontier26.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "LoveHack",
-          "deadline": "2026-12-24",
-          "source": "devpost",
-          "id": "d16669cbb8",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-11",
-          "is_new": false
-        },
-        {
-          "title": "Inceptrix 3.0 — Beginner Friendly, Education, Web",
-          "url": "https://inceptrix-hackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Tech Council - Jain Univeristy",
-          "deadline": "2026-12-24",
-          "source": "devpost",
-          "id": "2ad4a68fb1",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-20",
-          "is_new": true
-        },
-        {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
           "url": "https://slayy-hacks.devpost.com/",
           "date": "",
@@ -2182,6 +2112,20 @@
           "is_new": false
         },
         {
+          "title": "NeuroQuest - Exploring the Science of the Mind — Beginner Friendly, Health, Machine Learning/AI",
+          "url": "https://neuro-quest.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-26",
+          "source": "devpost",
+          "id": "6822b0a7f4",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-25",
+          "is_new": true
+        },
+        {
           "title": "AI for Humanity — Beginner Friendly, Machine Learning/AI, Social Good",
           "url": "https://ai-for-humanity.devpost.com/",
           "date": "",
@@ -2193,7 +2137,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ForgeHacks December 2026 — Beginner Friendly, Machine Learning/AI, Social Good",
@@ -2375,7 +2319,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Learn AR with SPECS — AR/VR, Machine Learning/AI, Design",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 11:49",
+  "generated_at": "2026-12-26 01:01",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 162,
+  "total": 160,
   "sources": [
     {
       "key": "ece",
@@ -2084,48 +2084,6 @@
       "error": null,
       "items": [
         {
-          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
-          "url": "https://creators-ai-winter-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Creators AI ",
-          "deadline": "2026-12-25",
-          "source": "devpost",
-          "id": "97d2b9d805",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-25",
-          "is_new": true
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-25",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-25",
-          "is_new": true
-        },
-        {
-          "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
-          "url": "https://slayy-hacks.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "cite & slayy",
-          "deadline": "2026-12-25",
-          "source": "devpost",
-          "id": "e7c745ffe0",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-16",
-          "is_new": false
-        },
-        {
           "title": "GenHacks — Beginner Friendly, IoT, Machine Learning/AI",
           "url": "https://genhacks-open.devpost.com/",
           "date": "",
@@ -2138,6 +2096,20 @@
           "hack": true,
           "first_seen": "2026-11-09",
           "is_new": false
+        },
+        {
+          "title": "Global Perceive Drawing Challenge — Beginner Friendly, Design, Music/Art",
+          "url": "https://perceive-drawing-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Perceive",
+          "deadline": "2026-12-26",
+          "source": "devpost",
+          "id": "98be8a4b85",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-26",
+          "is_new": true
         },
         {
           "title": "NeuroQuest - Exploring the Science of the Mind — Beginner Friendly, Health, Machine Learning/AI",
@@ -2179,7 +2151,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-21",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Global FinTech Innovation Challenge 2026 — Beginner Friendly, Fintech, Machine Learning/AI",

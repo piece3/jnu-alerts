@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25 00:57",
+  "generated_at": "2026-12-25 11:49",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 160,
+  "total": 162,
   "sources": [
     {
       "key": "ece",
@@ -2084,6 +2084,34 @@
       "error": null,
       "items": [
         {
+          "title": "Creators AI Winter Challenge — Enterprise, Fintech, Productivity",
+          "url": "https://creators-ai-winter-challenge.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Creators AI ",
+          "deadline": "2026-12-25",
+          "source": "devpost",
+          "id": "97d2b9d805",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-25",
+          "is_new": true
+        },
+        {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-25",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-25",
+          "is_new": true
+        },
+        {
           "title": "SLAY HACKS — Beginner Friendly, Open Ended, Machine Learning/AI",
           "url": "https://slayy-hacks.devpost.com/",
           "date": "",
@@ -2196,20 +2224,6 @@
           "is_new": false
         },
         {
-          "title": "HackTheFashion Global'26 — AR/VR, Beginner Friendly, Machine Learning/AI",
-          "url": "https://hackthefashion-global-26.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "AI SKILLS LAB KIET",
-          "deadline": "2026-12-31",
-          "source": "devpost",
-          "id": "be49fabcad",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-11",
-          "is_new": false
-        },
-        {
           "title": "Zyrelyx Global AI Hackathon — Machine Learning/AI, Open Ended, Web",
           "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
           "date": "",
@@ -2319,6 +2333,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-20",
+          "is_new": false
+        },
+        {
+          "title": "HackTheFashion Global'26 — AR/VR, Beginner Friendly, Machine Learning/AI",
+          "url": "https://hackthefashion-global-26.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "AI SKILLS LAB KIET",
+          "deadline": "2027-01-21",
+          "source": "devpost",
+          "id": "be49fabcad",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-11",
           "is_new": false
         },
         {

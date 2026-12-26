@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26 01:01",
+  "generated_at": "2026-12-26 11:41",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 160,
+  "total": 163,
   "sources": [
     {
       "key": "ece",
@@ -2084,6 +2084,34 @@
       "error": null,
       "items": [
         {
+          "title": "BioDiscovery: Exploring the Science of Life — Beginner Friendly, Education, Health",
+          "url": "https://biodiscovery.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-26",
+          "source": "devpost",
+          "id": "58a05405ba",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-26",
+          "is_new": true
+        },
+        {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-26",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-26",
+          "is_new": true
+        },
+        {
           "title": "GenHacks — Beginner Friendly, IoT, Machine Learning/AI",
           "url": "https://genhacks-open.devpost.com/",
           "date": "",
@@ -2096,6 +2124,20 @@
           "hack": true,
           "first_seen": "2026-11-09",
           "is_new": false
+        },
+        {
+          "title": "GenomeX: Decoding the Blueprint of Life — Beginner Friendly, Education, Health",
+          "url": "https://genomex.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-26",
+          "source": "devpost",
+          "id": "bfdeae9a6d",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-26",
+          "is_new": true
         },
         {
           "title": "Global Perceive Drawing Challenge — Beginner Friendly, Design, Music/Art",

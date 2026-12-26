@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26 11:41",
+  "generated_at": "2026-12-27 00:20",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 163,
+  "total": 160,
   "sources": [
     {
       "key": "ece",
@@ -1319,7 +1319,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-22",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "[접수마감] 데이터 분석 · 예측 모델링 및 AI 활용 웹앱 개발 참가자 모집",
@@ -2084,90 +2084,6 @@
       "error": null,
       "items": [
         {
-          "title": "BioDiscovery: Exploring the Science of Life — Beginner Friendly, Education, Health",
-          "url": "https://biodiscovery.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-26",
-          "source": "devpost",
-          "id": "58a05405ba",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-26",
-          "is_new": true
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-26",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-26",
-          "is_new": true
-        },
-        {
-          "title": "GenHacks — Beginner Friendly, IoT, Machine Learning/AI",
-          "url": "https://genhacks-open.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Shail & Sharaf",
-          "deadline": "2026-12-26",
-          "source": "devpost",
-          "id": "ab3d9a75dc",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-11-09",
-          "is_new": false
-        },
-        {
-          "title": "GenomeX: Decoding the Blueprint of Life — Beginner Friendly, Education, Health",
-          "url": "https://genomex.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-26",
-          "source": "devpost",
-          "id": "bfdeae9a6d",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-26",
-          "is_new": true
-        },
-        {
-          "title": "Global Perceive Drawing Challenge — Beginner Friendly, Design, Music/Art",
-          "url": "https://perceive-drawing-challenge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Perceive",
-          "deadline": "2026-12-26",
-          "source": "devpost",
-          "id": "98be8a4b85",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-26",
-          "is_new": true
-        },
-        {
-          "title": "NeuroQuest - Exploring the Science of the Mind — Beginner Friendly, Health, Machine Learning/AI",
-          "url": "https://neuro-quest.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-26",
-          "source": "devpost",
-          "id": "6822b0a7f4",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-25",
-          "is_new": true
-        },
-        {
           "title": "AI for Humanity — Beginner Friendly, Machine Learning/AI, Social Good",
           "url": "https://ai-for-humanity.devpost.com/",
           "date": "",
@@ -2207,6 +2123,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-22",
+          "is_new": false
+        },
+        {
+          "title": "Silicon Valley Buildathon — Open Ended, Beginner Friendly, Low/No Code",
+          "url": "https://silicon-valley-buildathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Silicon Hacks Team",
+          "deadline": "2026-12-28",
+          "source": "devpost",
+          "id": "772adb6fff",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-27",
           "is_new": true
         },
         {
@@ -2238,6 +2168,20 @@
           "is_new": false
         },
         {
+          "title": "NeuroQuest - Exploring the Science of the Mind — Beginner Friendly, Health, Machine Learning/AI",
+          "url": "https://neuro-quest.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "GlobalInnovationLeague",
+          "deadline": "2026-12-30",
+          "source": "devpost",
+          "id": "6822b0a7f4",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-25",
+          "is_new": true
+        },
+        {
           "title": "Zyrelyx Global AI Hackathon — Machine Learning/AI, Open Ended, Web",
           "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
           "date": "",
@@ -2264,6 +2208,20 @@
           "hack": true,
           "first_seen": "2026-10-27",
           "is_new": false
+        },
+        {
+          "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology — Education, Health, Beginner Friendly",
+          "url": "https://codethecure-winter-hackathon.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "CodeTheCure",
+          "deadline": "2027-01-06",
+          "source": "devpost",
+          "id": "e5972d3d2b",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-27",
+          "is_new": true
         },
         {
           "title": "Open Agentic Web Challenge — Machine Learning/AI, Web, Social Good",

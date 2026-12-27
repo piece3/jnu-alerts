@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 11:02",
+  "generated_at": "2026-12-28 00:43",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 162,
+  "total": 159,
   "sources": [
     {
       "key": "ece",
@@ -1842,18 +1842,18 @@
       "error": null,
       "items": [
         {
-          "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
-          "url": "https://linkareer.com/activity/370690",
+          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
+          "url": "https://linkareer.com/activity/358358",
           "date": "",
           "pinned": false,
-          "author": "베이글코드",
-          "deadline": "2026-12-27",
+          "author": "중앙대학교",
+          "deadline": "2026-12-31",
           "source": "linkareer",
-          "id": "c7ee6818fe",
+          "id": "a63734c349",
           "category": "contest",
           "hack": false,
-          "first_seen": "2026-12-11",
-          "is_new": false
+          "first_seen": "2026-12-28",
+          "is_new": true
         },
         {
           "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
@@ -2007,20 +2007,6 @@
       "error": null,
       "items": [
         {
-          "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼 (기간연장)",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112810",
-          "date": "",
-          "pinned": false,
-          "author": "베이글코드",
-          "deadline": "2026-12-28",
-          "source": "wevity",
-          "id": "d34dbe24e1",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-23",
-          "is_new": true
-        },
-        {
           "title": "2026 AI 플레이 콘텐츠 제작 공모전",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
           "date": "",
@@ -2084,76 +2070,6 @@
       "error": null,
       "items": [
         {
-          "title": "AI for Humanity — Beginner Friendly, Machine Learning/AI, Social Good",
-          "url": "https://ai-for-humanity.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "353e6d53e6",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-20",
-          "is_new": false
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-27",
-          "is_new": true
-        },
-        {
-          "title": "ForgeHacks December 2026 — Beginner Friendly, Machine Learning/AI, Social Good",
-          "url": "https://forgehacks-december-2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "ForgeHacks",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "d0867733b9",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-21",
-          "is_new": false
-        },
-        {
-          "title": "Global FinTech Innovation Challenge 2026 — Beginner Friendly, Fintech, Machine Learning/AI",
-          "url": "https://global-fintech-2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "ffe5b13ed3",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-22",
-          "is_new": false
-        },
-        {
-          "title": "checkpoint x lineage — unfinished business — Beginner Friendly, Machine Learning/AI, Open Ended",
-          "url": "https://checkpoint-x-lineage.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Checkpoint",
-          "deadline": "2026-12-27",
-          "source": "devpost",
-          "id": "464c13857e",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-27",
-          "is_new": true
-        },
-        {
           "title": "Silicon Valley Buildathon — Open Ended, Beginner Friendly, Low/No Code",
           "url": "https://silicon-valley-buildathon.devpost.com/",
           "date": "",
@@ -2179,7 +2095,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-23",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",
@@ -2194,6 +2110,20 @@
           "hack": true,
           "first_seen": "2026-12-13",
           "is_new": false
+        },
+        {
+          "title": "CrackleHacks — Education, Gaming, Web",
+          "url": "https://cracklehacks.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hyperlattice",
+          "deadline": "2026-12-30",
+          "source": "devpost",
+          "id": "0145fe7367",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-28",
+          "is_new": true
         },
         {
           "title": "NeuroQuest - Exploring the Science of the Mind — Beginner Friendly, Health, Machine Learning/AI",
@@ -2252,6 +2182,20 @@
           "is_new": true
         },
         {
+          "title": "AI in Finance: Investing & Financial Decisions — Beginner Friendly, Fintech, Machine Learning/AI",
+          "url": "https://ai-in-finance-investing.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Open Health AI Collective",
+          "deadline": "2027-01-10",
+          "source": "devpost",
+          "id": "809cab276e",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-28",
+          "is_new": true
+        },
+        {
           "title": "Open Agentic Web Challenge — Machine Learning/AI, Web, Social Good",
           "url": "https://cognizant-agenticweb.devpost.com/",
           "date": "",
@@ -2278,6 +2222,20 @@
           "hack": true,
           "first_seen": "2026-11-18",
           "is_new": false
+        },
+        {
+          "title": "12 days of AI — Beginner Friendly, Machine Learning/AI, Open Ended",
+          "url": "https://12-days-of-ai.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Westwood AI Club",
+          "deadline": "2027-01-14",
+          "source": "devpost",
+          "id": "a5dfd6c620",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-28",
+          "is_new": true
         },
         {
           "title": "Syntax Summit — DevOps, Machine Learning/AI, Robotic Process Automation",
@@ -2361,7 +2319,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-23",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Twilio Voice AI Hackathon — Machine Learning/AI, Communication, Voice skills",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28 11:28",
+  "generated_at": "2026-12-29 04:29",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 161,
+  "total": 160,
   "sources": [
     {
       "key": "ece",
@@ -894,7 +894,7 @@
           "is_new": false
         },
         {
-          "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(12/16~12/23)",
+          "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(AWS 추가모집)",
           "url": "https://aicoss.ac.kr/www/notice/view/4143?bd=notice&page=1",
           "date": "2026-12-11",
           "pinned": true,
@@ -1842,20 +1842,6 @@
       "error": null,
       "items": [
         {
-          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
-          "url": "https://linkareer.com/activity/358358",
-          "date": "",
-          "pinned": false,
-          "author": "중앙대학교",
-          "deadline": "2026-12-31",
-          "source": "linkareer",
-          "id": "a63734c349",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-28",
-          "is_new": true
-        },
-        {
           "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
           "url": "https://linkareer.com/activity/370697",
           "date": "",
@@ -1951,7 +1937,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-24",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "제 1회 에임무비 AI 영화 공모전",
@@ -1966,6 +1952,20 @@
           "hack": false,
           "first_seen": "2026-12-17",
           "is_new": false
+        },
+        {
+          "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+          "url": "https://linkareer.com/activity/371394",
+          "date": "",
+          "pinned": false,
+          "author": "키움증권",
+          "deadline": "2027-01-22",
+          "source": "linkareer",
+          "id": "68224f53d7",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-29",
+          "is_new": true
         },
         {
           "title": "한국인공지능올림피아드 (KOAI) 2027",
@@ -2035,6 +2035,20 @@
           "is_new": false
         },
         {
+          "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
+          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113113",
+          "date": "",
+          "pinned": false,
+          "author": "스마트플레이",
+          "deadline": "2027-01-01",
+          "source": "wevity",
+          "id": "89b4d8a64e",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-29",
+          "is_new": true
+        },
+        {
           "title": "제3회 컴투스 글로벌 게임개발 공모전",
           "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112947",
           "date": "",
@@ -2070,48 +2084,6 @@
       "error": null,
       "items": [
         {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-28",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-28",
-          "is_new": true
-        },
-        {
-          "title": "Silicon Valley Buildathon — Open Ended, Beginner Friendly, Low/No Code",
-          "url": "https://silicon-valley-buildathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Silicon Hacks Team",
-          "deadline": "2026-12-28",
-          "source": "devpost",
-          "id": "772adb6fff",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-27",
-          "is_new": true
-        },
-        {
-          "title": "UrbanForge: Engineering Tomorrow's Cities — Beginner Friendly, Machine Learning/AI, Social Good",
-          "url": "https://urbanforge.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "GlobalInnovationLeague",
-          "deadline": "2026-12-28",
-          "source": "devpost",
-          "id": "044911ca10",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-23",
-          "is_new": false
-        },
-        {
           "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",
           "url": "https://constructed-2026.devpost.com/",
           "date": "",
@@ -2124,6 +2096,20 @@
           "hack": true,
           "first_seen": "2026-12-13",
           "is_new": false
+        },
+        {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-29",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-28",
+          "is_new": true
         },
         {
           "title": "CrackleHacks — Education, Gaming, Web",
@@ -2151,6 +2137,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-25",
+          "is_new": true
+        },
+        {
+          "title": "Global Open source competition (Elite Coders Winter of Code) — Beginner Friendly, Low/No Code, Open Ended",
+          "url": "https://ecwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "elite coders",
+          "deadline": "2026-12-31",
+          "source": "devpost",
+          "id": "d9b0b15ad9",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-29",
           "is_new": true
         },
         {
@@ -2236,20 +2236,6 @@
           "hack": true,
           "first_seen": "2026-11-18",
           "is_new": false
-        },
-        {
-          "title": "NUS FinTech Summit 2027 — Fintech",
-          "url": "https://nus-fintech-summit-2027.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "NUS Fintech Society",
-          "deadline": "2027-01-12",
-          "source": "devpost",
-          "id": "643cf9ec74",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-28",
-          "is_new": true
         },
         {
           "title": "12 days of AI — Beginner Friendly, Machine Learning/AI, Open Ended",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28 00:43",
+  "generated_at": "2026-12-28 11:28",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 159,
+  "total": 161,
   "sources": [
     {
       "key": "ece",
@@ -852,6 +852,20 @@
       "error": null,
       "items": [
         {
+          "title": "[성균관대] 2026년 AICOSS 창업 릴레이 전문 특강 X AWS 교육 참가자 모집",
+          "url": "https://aicoss.ac.kr/www/notice/view/4148?bd=notice&page=1",
+          "date": "2026-12-28",
+          "pinned": true,
+          "author": "",
+          "source": "aicoss",
+          "id": "9c8edd0dd9",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-28",
+          "is_new": true
+        },
+        {
           "title": "2026년 2학기 교과목 만족도 조사 안내(~27/1/3까지)",
           "url": "https://aicoss.ac.kr/www/notice/view/4146?bd=notice&page=1",
           "date": "2026-12-18",
@@ -1045,20 +1059,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-10-30",
-          "is_new": false
-        },
-        {
-          "title": "2026 AICOSS-UTAS 글로벌 학생프로그램 합격자 발표 일정 안내",
-          "url": "https://aicoss.ac.kr/www/notice/view/4126?bd=notice&page=1",
-          "date": "2026-10-23",
-          "pinned": false,
-          "author": "",
-          "source": "aicoss",
-          "id": "3090c76495",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-10-23",
           "is_new": false
         }
       ]
@@ -2070,6 +2070,20 @@
       "error": null,
       "items": [
         {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2026-12-28",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-28",
+          "is_new": true
+        },
+        {
           "title": "Silicon Valley Buildathon — Open Ended, Beginner Friendly, Low/No Code",
           "url": "https://silicon-valley-buildathon.devpost.com/",
           "date": "",
@@ -2222,6 +2236,20 @@
           "hack": true,
           "first_seen": "2026-11-18",
           "is_new": false
+        },
+        {
+          "title": "NUS FinTech Summit 2027 — Fintech",
+          "url": "https://nus-fintech-summit-2027.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "NUS Fintech Society",
+          "deadline": "2027-01-12",
+          "source": "devpost",
+          "id": "643cf9ec74",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-28",
+          "is_new": true
         },
         {
           "title": "12 days of AI — Beginner Friendly, Machine Learning/AI, Open Ended",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 04:29",
+  "generated_at": "2026-12-29 13:28",
   "schedule": "매일 08시·18시 자동 갱신",
   "total": 160,
   "sources": [
@@ -757,20 +757,6 @@
       "error": null,
       "items": [
         {
-          "title": "[학생필독] ★★2026년 2차(하반기) 소중마일리지 최종 결과 공지★★",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1096&mod=document",
-          "date": "2026-12-11",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "fcb1d69c0d",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-11",
-          "is_new": false
-        },
-        {
           "title": "[AI부트캠프사업단] 2026학년도 동계 인턴십(현장실습) 3차 추가 모집 안내",
           "url": "https://sojoong.kr/notice/notice-board/?uid=1094&mod=document",
           "date": "2026-12-09",
@@ -779,20 +765,6 @@
           "source": "sojoong",
           "id": "a9f020fe3d",
           "category": "job",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-09",
-          "is_new": false
-        },
-        {
-          "title": "[모집홍보] 2027년 전남대학교 소프트웨어중심대학사업단 운영보조학생 모집 안내",
-          "url": "https://sojoong.kr/notice/notice-board/?uid=1093&mod=document",
-          "date": "2026-12-09",
-          "pinned": true,
-          "author": "",
-          "source": "sojoong",
-          "id": "941f4c55b0",
-          "category": "academic",
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-09",
@@ -894,20 +866,6 @@
           "is_new": false
         },
         {
-          "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내(AWS 추가모집)",
-          "url": "https://aicoss.ac.kr/www/notice/view/4143?bd=notice&page=1",
-          "date": "2026-12-11",
-          "pinned": true,
-          "author": "",
-          "source": "aicoss",
-          "id": "e1328aa978",
-          "category": "academic",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-11",
-          "is_new": false
-        },
-        {
           "title": "2026년도 11월호 AICOSS 레터",
           "url": "https://aicoss.ac.kr/www/notice/view/4137?bd=notice&page=1",
           "date": "2026-12-03",
@@ -933,6 +891,20 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-10-31",
+          "is_new": false
+        },
+        {
+          "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내",
+          "url": "https://aicoss.ac.kr/www/notice/view/4143?bd=notice&page=1",
+          "date": "2026-12-11",
+          "pinned": false,
+          "author": "",
+          "source": "aicoss",
+          "id": "e1328aa978",
+          "category": "academic",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2026-12-11",
           "is_new": false
         },
         {
@@ -2012,7 +1984,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -2026,7 +1998,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2040,7 +2012,7 @@
           "date": "",
           "pinned": false,
           "author": "스마트플레이",
-          "deadline": "2027-01-01",
+          "deadline": "2026-12-31",
           "source": "wevity",
           "id": "89b4d8a64e",
           "category": "contest",
@@ -2054,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-26",
+          "deadline": "2027-02-25",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2182,6 +2154,20 @@
           "is_new": false
         },
         {
+          "title": "HackTheCure — Beginner Friendly, Health, Social Good",
+          "url": "https://hackthecure.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "HackTheCure",
+          "deadline": "2027-01-03",
+          "source": "devpost",
+          "id": "e2030da580",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-29",
+          "is_new": true
+        },
+        {
           "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology — Education, Health, Beginner Friendly",
           "url": "https://codethecure-winter-hackathon.devpost.com/",
           "date": "",
@@ -2236,6 +2222,20 @@
           "hack": true,
           "first_seen": "2026-11-18",
           "is_new": false
+        },
+        {
+          "title": "NUS FinTech Summit 2027 — Fintech",
+          "url": "https://nus-fintech-summit-2027.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "NUS Fintech Society",
+          "deadline": "2027-01-12",
+          "source": "devpost",
+          "id": "643cf9ec74",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-29",
+          "is_new": true
         },
         {
           "title": "12 days of AI — Beginner Friendly, Machine Learning/AI, Open Ended",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 13:28",
+  "generated_at": "2026-12-30 01:49",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 160,
+  "total": 161,
   "sources": [
     {
       "key": "ece",
@@ -1814,6 +1814,20 @@
       "error": null,
       "items": [
         {
+          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
+          "url": "https://linkareer.com/activity/358358",
+          "date": "",
+          "pinned": false,
+          "author": "중앙대학교",
+          "deadline": "2026-12-31",
+          "source": "linkareer",
+          "id": "a63734c349",
+          "category": "contest",
+          "hack": false,
+          "first_seen": "2026-12-30",
+          "is_new": true
+        },
+        {
           "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
           "url": "https://linkareer.com/activity/370697",
           "date": "",
@@ -1984,7 +1998,7 @@
           "date": "",
           "pinned": false,
           "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "f840dfbd4e",
           "category": "contest",
@@ -1998,7 +2012,7 @@
           "date": "",
           "pinned": false,
           "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "5c249f0b63",
           "category": "contest",
@@ -2012,7 +2026,7 @@
           "date": "",
           "pinned": false,
           "author": "스마트플레이",
-          "deadline": "2026-12-31",
+          "deadline": "2027-01-01",
           "source": "wevity",
           "id": "89b4d8a64e",
           "category": "contest",
@@ -2026,7 +2040,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-25",
+          "deadline": "2027-02-26",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2056,34 +2070,6 @@
       "error": null,
       "items": [
         {
-          "title": "ConstructEd 2026 — Education, Machine Learning/AI, Open Ended",
-          "url": "https://constructed-2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "LeapOn",
-          "deadline": "2026-12-29",
-          "source": "devpost",
-          "id": "43aa23062a",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-13",
-          "is_new": false
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-29",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-28",
-          "is_new": true
-        },
-        {
           "title": "CrackleHacks — Education, Gaming, Web",
           "url": "https://cracklehacks.devpost.com/",
           "date": "",
@@ -2109,6 +2095,20 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-25",
+          "is_new": false
+        },
+        {
+          "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app — Beginner Friendly, Cybersecurity, Education",
+          "url": "https://305codefestdec2026.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "COLORSTACKatFIU",
+          "deadline": "2026-12-31",
+          "source": "devpost",
+          "id": "669eb2f599",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-30",
           "is_new": true
         },
         {
@@ -2348,6 +2348,20 @@
           "hack": true,
           "first_seen": "2026-12-02",
           "is_new": false
+        },
+        {
+          "title": "HACKRISE'26 — DevOps, Machine Learning/AI, Web",
+          "url": "https://hackrise-26.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Mulearn MBCCET ",
+          "deadline": "2027-01-31",
+          "source": "devpost",
+          "id": "95b9196b65",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2026-12-30",
+          "is_new": true
         },
         {
           "title": "Build with AI - PICO Space Program — AR/VR, Machine Learning/AI, Web",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 12:12",
+  "generated_at": "2027-01-01 01:49",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 162,
+  "total": 156,
   "sources": [
     {
       "key": "ece",
@@ -9,8 +9,8 @@
       "url": "https://ece.jnu.ac.kr/bbs/ece/2770/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='ece.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/ece/2770/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='ece.jnu.ac.kr', port=443): Failed to resolve 'ece.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[일반] 2026학년도 동계방학 셔틀버스(광주↔여수캠퍼스) 운행 계획 안내",
@@ -160,8 +160,8 @@
       "url": "https://eng.jnu.ac.kr/bbs/eng/993/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='eng.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/eng/993/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='eng.jnu.ac.kr', port=443): Failed to resolve 'eng.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "2027년 상반기 대한무역투자진흥공사(KOTRA) 해외무역관 현장실습(~12/17)",
@@ -173,7 +173,7 @@
           "id": "94e517d25d",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-12-17",
           "first_seen": "2026-12-16",
           "is_new": false
         },
@@ -201,7 +201,7 @@
           "id": "958b8e94ce",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-12-16",
           "first_seen": "2026-12-08",
           "is_new": false
         },
@@ -229,7 +229,7 @@
           "id": "f46d662d7a",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-12-07",
           "first_seen": "2026-11-24",
           "is_new": false
         },
@@ -257,7 +257,7 @@
           "id": "44a4dd80d2",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-12-06",
           "first_seen": "2026-11-17",
           "is_new": false
         },
@@ -271,7 +271,7 @@
           "id": "cc95ddb7fd",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-29",
           "first_seen": "2026-11-12",
           "is_new": false
         },
@@ -285,7 +285,7 @@
           "id": "89c83e468e",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-12-11",
           "first_seen": "2026-11-11",
           "is_new": false
         },
@@ -299,7 +299,7 @@
           "id": "5a7df884d1",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-24",
           "first_seen": "2026-11-09",
           "is_new": false
         }
@@ -311,8 +311,8 @@
       "url": "https://eng.jnu.ac.kr/bbs/eng/1287/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='eng.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/eng/1287/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='eng.jnu.ac.kr', port=443): Failed to resolve 'eng.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[광주 근무] ㈜제이더블유테크널러지(반도체 장비 업체) 다이본딩 장비 셋업 엔지니어 채용(",
@@ -338,7 +338,7 @@
           "id": "0638936e45",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-10-27",
           "first_seen": "2026-10-08",
           "is_new": false
         },
@@ -352,7 +352,7 @@
           "id": "e706ca67d5",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-13",
           "first_seen": "2026-10-07",
           "is_new": false
         },
@@ -366,7 +366,7 @@
           "id": "623d560c3b",
           "category": "job",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-09-30",
           "first_seen": "2026-09-08",
           "is_new": false
         },
@@ -463,7 +463,7 @@
       "kind": "jnu",
       "group": "jnu",
       "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Max retries exceeded with url: /WebApp/web/HOM/COM/Board/board.aspx?boardID=5 (Caused by NameResolutionError(\"HTTPSConnection(host='www.jnu.ac.kr', port=443): Failed to resolve 'www.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='www.jnu.ac.kr', port=443): Read timed out. (read timeout=25)",
       "items": [
         {
           "title": "[학사안내] 2027학년도 1학기 일반대학원 전과 공고",
@@ -820,8 +820,8 @@
       "url": "https://aicoss.ac.kr/www/notice/",
       "kind": "www",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='aicoss.ac.kr', port=443): Max retries exceeded with url: /www/notice/ (Caused by NameResolutionError(\"HTTPSConnection(host='aicoss.ac.kr', port=443): Failed to resolve 'aicoss.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "[성균관대] 2026년 AICOSS 창업 릴레이 전문 특강 X AWS 교육 참가자 모집",
@@ -849,20 +849,6 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-19",
-          "is_new": false
-        },
-        {
-          "title": "AICOSS 자율주행 경진대회 참여 안내(~12/22까지)",
-          "url": "https://aicoss.ac.kr/www/notice/view/4145?bd=notice&page=1",
-          "date": "2026-12-15",
-          "pinned": true,
-          "author": "",
-          "source": "aicoss",
-          "id": "fb14a6dc4d",
-          "category": "contest",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-12-15",
           "is_new": false
         },
         {
@@ -894,6 +880,20 @@
           "is_new": false
         },
         {
+          "title": "AICOSS 자율주행 경진대회 참여 안내(~12/22까지)",
+          "url": "https://aicoss.ac.kr/www/notice/view/4145?bd=notice&page=1",
+          "date": "2026-12-15",
+          "pinned": false,
+          "author": "",
+          "source": "aicoss",
+          "id": "fb14a6dc4d",
+          "category": "contest",
+          "hack": false,
+          "deadline": "2027-12-22",
+          "first_seen": "2026-12-15",
+          "is_new": false
+        },
+        {
           "title": "「AIB 컨소시엄 2026 동계 자격증 취득 비교과 프로그램」수강신청 안내",
           "url": "https://aicoss.ac.kr/www/notice/view/4143?bd=notice&page=1",
           "date": "2026-12-11",
@@ -917,7 +917,7 @@
           "id": "421cbe167a",
           "category": "contest",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-12-20",
           "first_seen": "2026-12-10",
           "is_new": false
         },
@@ -945,7 +945,7 @@
           "id": "abcab18a5b",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-30",
           "first_seen": "2026-11-26",
           "is_new": false
         },
@@ -973,7 +973,7 @@
           "id": "8278ebab99",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-22",
           "first_seen": "2026-11-17",
           "is_new": false
         },
@@ -1015,7 +1015,7 @@
           "id": "f2ba92791b",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-11",
           "first_seen": "2026-10-30",
           "is_new": false
         },
@@ -1110,7 +1110,7 @@
           "id": "fe06adde30",
           "category": "academic",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-20",
           "first_seen": "2026-11-11",
           "is_new": false
         },
@@ -1124,7 +1124,7 @@
           "id": "fb5ee5e8e3",
           "category": "academic",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-06",
           "first_seen": "2026-10-27",
           "is_new": false
         },
@@ -1138,7 +1138,7 @@
           "id": "5d7cda40e6",
           "category": "contest",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-13",
           "first_seen": "2026-10-27",
           "is_new": false
         },
@@ -1180,7 +1180,7 @@
           "id": "1b9f20f96f",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-09-30",
           "first_seen": "2026-10-08",
           "is_new": false
         },
@@ -1208,7 +1208,7 @@
           "id": "f590e10477",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-09-21",
           "first_seen": "2026-09-08",
           "is_new": false
         },
@@ -1262,8 +1262,8 @@
       "url": "https://icee.jnu.ac.kr/bbs/icee/2798/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='icee.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/icee/2798/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='icee.jnu.ac.kr', port=443): Failed to resolve 'icee.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
         {
           "title": "포트폴리오 우수작 및 공학수기집 게재 안내",
@@ -1427,9 +1427,23 @@
       "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/artclList.do",
       "kind": "k2web",
       "group": "jnu",
-      "stale": true,
-      "error": "ConnectionError: HTTPSConnectionPool(host='diasporabk21.jnu.ac.kr', port=443): Max retries exceeded with url: /bbs/diasporabk21/741/artclList.do (Caused by NameResolutionError(\"HTTPSConnection(host='diasporabk21.jnu.ac.kr', port=443): Failed to resolve 'diasporabk21.jnu.ac.kr' ([Errno -3] Temporary failure in name resolution)\"))",
+      "stale": false,
+      "error": null,
       "items": [
+        {
+          "title": "[신입생 모집] 2027학년도 전기(3차) 일반대학원 신입생 모집(일반전형)",
+          "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/1065314/artclView.do",
+          "date": "2026-12-31",
+          "pinned": false,
+          "author": "장윤재",
+          "source": "diaspora",
+          "id": "9763f89408",
+          "category": "notice",
+          "hack": false,
+          "deadline": null,
+          "first_seen": "2027-01-01",
+          "is_new": true
+        },
         {
           "title": "[신입생 모집] 2027학년도 전기(2차) 일반대학원 신입생 모집(일반전형)",
           "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/1061766/artclView.do",
@@ -1555,20 +1569,6 @@
           "deadline": null,
           "first_seen": "2026-09-08",
           "is_new": false
-        },
-        {
-          "title": "[특강] Floating families? New Chinese migrants in New Zealand and their multi-generational families(Li",
-          "url": "https://diasporabk21.jnu.ac.kr/bbs/diasporabk21/741/940211/artclView.do",
-          "date": "2025-11-17",
-          "pinned": false,
-          "author": "장윤재",
-          "source": "diaspora",
-          "id": "922489ba0c",
-          "category": "notice",
-          "hack": false,
-          "deadline": null,
-          "first_seen": "2026-09-08",
-          "is_new": false
         }
       ]
     },
@@ -1633,7 +1633,7 @@
           "id": "1f2125bc84",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-16",
           "first_seen": "2026-09-08",
           "is_new": false
         },
@@ -1647,7 +1647,7 @@
           "id": "208ce0d64f",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-15",
           "first_seen": "2026-09-08",
           "is_new": false
         },
@@ -1661,7 +1661,7 @@
           "id": "73127365ae",
           "category": "notice",
           "hack": false,
-          "deadline": null,
+          "deadline": "2027-11-15",
           "first_seen": "2026-10-07",
           "is_new": false
         },
@@ -1813,20 +1813,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "2026 AI 플레이 콘텐츠 제작 공모전 공모전",
-          "url": "https://linkareer.com/activity/358358",
-          "date": "",
-          "pinned": false,
-          "author": "중앙대학교",
-          "deadline": "2026-12-31",
-          "source": "linkareer",
-          "id": "a63734c349",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-30",
-          "is_new": true
-        },
         {
           "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
           "url": "https://linkareer.com/activity/370697",
@@ -1993,45 +1979,17 @@
       "error": null,
       "items": [
         {
-          "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=111800",
+          "title": "제 1회 키움증권 AI 트레이딩 에이전트 해커톤",
+          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113148",
           "date": "",
           "pinned": false,
-          "author": "중앙대학교",
-          "deadline": "2026-12-31",
+          "author": "키움증권",
+          "deadline": "2027-01-23",
           "source": "wevity",
-          "id": "f840dfbd4e",
+          "id": "4bb140fb9b",
           "category": "contest",
-          "hack": false,
-          "first_seen": "2026-11-13",
-          "is_new": false
-        },
-        {
-          "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=112818",
-          "date": "",
-          "pinned": false,
-          "author": "교육부, 한국장학재단",
-          "deadline": "2026-12-31",
-          "source": "wevity",
-          "id": "5c249f0b63",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-13",
-          "is_new": false
-        },
-        {
-          "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
-          "url": "https://www.wevity.com/?c=find&s=1&gbn=view&ix=113113",
-          "date": "",
-          "pinned": false,
-          "author": "스마트플레이",
-          "deadline": "2026-12-31",
-          "source": "wevity",
-          "id": "89b4d8a64e",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-29",
+          "hack": true,
+          "first_seen": "2027-01-01",
           "is_new": true
         },
         {
@@ -2040,7 +1998,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-25",
+          "deadline": "2027-02-26",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2069,62 +2027,6 @@
       "stale": false,
       "error": null,
       "items": [
-        {
-          "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app — Beginner Friendly, Cybersecurity, Education",
-          "url": "https://305codefestdec2026.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "COLORSTACKatFIU",
-          "deadline": "2026-12-31",
-          "source": "devpost",
-          "id": "669eb2f599",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-30",
-          "is_new": true
-        },
-        {
-          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
-          "url": "https://devwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Hackspire AI",
-          "deadline": "2026-12-31",
-          "source": "devpost",
-          "id": "e9321870c2",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-31",
-          "is_new": true
-        },
-        {
-          "title": "Global Open source competition (Elite Coders Winter of Code) — Beginner Friendly, Low/No Code, Open Ended",
-          "url": "https://ecwoc.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "elite coders",
-          "deadline": "2026-12-31",
-          "source": "devpost",
-          "id": "d9b0b15ad9",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-29",
-          "is_new": true
-        },
-        {
-          "title": "Zyrelyx Global AI Hackathon — Machine Learning/AI, Open Ended, Web",
-          "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Zyrelyx",
-          "deadline": "2026-12-31",
-          "source": "devpost",
-          "id": "39bd1e997a",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-04",
-          "is_new": false
-        },
         {
           "title": "InnovArt 2027: Art and Technology Hack Day — Music/Art, Beginner Friendly, Open Ended",
           "url": "https://innovart2027.devpost.com/",
@@ -2179,7 +2081,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-27",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "AI in Finance: Investing & Financial Decisions — Beginner Friendly, Fintech, Machine Learning/AI",
@@ -2350,6 +2252,20 @@
           "is_new": false
         },
         {
+          "title": "unihacks — Beginner Friendly, Education, Social Good",
+          "url": "https://unihacks-youth.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "VidOpt LLC",
+          "deadline": "2027-01-25",
+          "source": "devpost",
+          "id": "a71eefb872",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-01",
+          "is_new": true
+        },
+        {
           "title": "HACKRISE'26 — DevOps, Machine Learning/AI, Web",
           "url": "https://hackrise-26.devpost.com/",
           "date": "",
@@ -2392,20 +2308,6 @@
           "is_new": false
         },
         {
-          "title": "AGENTRA 2K26 — Machine Learning/AI, Open Ended, Productivity",
-          "url": "https://agentra-2k26.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "Innovation Hacks",
-          "deadline": "2027-02-12",
-          "source": "devpost",
-          "id": "7f23b3135c",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2026-12-31",
-          "is_new": true
-        },
-        {
           "title": "Teens in AI Global Challenge 2027 — Databases, Web, Beginner Friendly",
           "url": "https://teens-in-ai.devpost.com/",
           "date": "",
@@ -2432,6 +2334,20 @@
           "hack": true,
           "first_seen": "2026-12-19",
           "is_new": false
+        },
+        {
+          "title": "evensonarisnord — Communication, Databases",
+          "url": "https://evensonarisnord.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "HoustonHacks2026",
+          "deadline": null,
+          "source": "devpost",
+          "id": "7ce2d7dd3c",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-01",
+          "is_new": true
         }
       ]
     }

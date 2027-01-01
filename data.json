@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 01:49",
+  "generated_at": "2027-01-01 12:22",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 156,
+  "total": 158,
   "sources": [
     {
       "key": "ece",
@@ -1984,7 +1984,7 @@
           "date": "",
           "pinned": false,
           "author": "키움증권",
-          "deadline": "2027-01-23",
+          "deadline": "2027-01-22",
           "source": "wevity",
           "id": "4bb140fb9b",
           "category": "contest",
@@ -1998,7 +1998,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-26",
+          "deadline": "2027-02-25",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2028,6 +2028,20 @@
       "error": null,
       "items": [
         {
+          "title": "Dev Winter of Creativity — Enterprise, Low/No Code, Productivity",
+          "url": "https://devwoc.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Hackspire AI",
+          "deadline": "2027-01-02",
+          "source": "devpost",
+          "id": "e9321870c2",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-01",
+          "is_new": true
+        },
+        {
           "title": "InnovArt 2027: Art and Technology Hack Day — Music/Art, Beginner Friendly, Open Ended",
           "url": "https://innovart2027.devpost.com/",
           "date": "",
@@ -2040,6 +2054,20 @@
           "hack": true,
           "first_seen": "2026-10-27",
           "is_new": false
+        },
+        {
+          "title": "BeyondTomorrow Summit — Enterprise, Fintech, Health",
+          "url": "https://beyondtomorrow-summit.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "beyond Tomorrow Summit",
+          "deadline": "2027-01-03",
+          "source": "devpost",
+          "id": "2d9596035f",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-01",
+          "is_new": true
         },
         {
           "title": "CrackleHacks — Education, Gaming, Web",
@@ -2252,20 +2280,6 @@
           "is_new": false
         },
         {
-          "title": "unihacks — Beginner Friendly, Education, Social Good",
-          "url": "https://unihacks-youth.devpost.com/",
-          "date": "",
-          "pinned": false,
-          "author": "VidOpt LLC",
-          "deadline": "2027-01-25",
-          "source": "devpost",
-          "id": "a71eefb872",
-          "category": "contest",
-          "hack": true,
-          "first_seen": "2027-01-01",
-          "is_new": true
-        },
-        {
           "title": "HACKRISE'26 — DevOps, Machine Learning/AI, Web",
           "url": "https://hackrise-26.devpost.com/",
           "date": "",
@@ -2306,6 +2320,20 @@
           "hack": true,
           "first_seen": "2026-12-12",
           "is_new": false
+        },
+        {
+          "title": "AGENTRA 2K26 — Machine Learning/AI, Open Ended, Productivity",
+          "url": "https://agentra-2k26.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "Innovation Hacks",
+          "deadline": "2027-02-12",
+          "source": "devpost",
+          "id": "7f23b3135c",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-01",
+          "is_new": true
         },
         {
           "title": "Teens in AI Global Challenge 2027 — Databases, Web, Beginner Friendly",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 12:22",
+  "generated_at": "2027-01-02 01:57",
   "schedule": "매일 08시·18시 자동 갱신",
-  "total": 158,
+  "total": 159,
   "sources": [
     {
       "key": "ece",
@@ -366,7 +366,7 @@
           "id": "623d560c3b",
           "category": "job",
           "hack": false,
-          "deadline": "2027-09-30",
+          "deadline": null,
           "first_seen": "2026-09-08",
           "is_new": false
         },
@@ -835,7 +835,7 @@
           "hack": false,
           "deadline": null,
           "first_seen": "2026-12-28",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "2026년 2학기 교과목 만족도 조사 안내(~27/1/3까지)",
@@ -1814,20 +1814,6 @@
       "error": null,
       "items": [
         {
-          "title": "[총상금 140만원!] AI 실무 역량도 쌓고 수상경력도 얻자! 2027년 AI 직무 실무 과제 경진대회",
-          "url": "https://linkareer.com/activity/370697",
-          "date": "",
-          "pinned": false,
-          "author": "우석대학교",
-          "deadline": "2027-01-01",
-          "source": "linkareer",
-          "id": "85a05f2e09",
-          "category": "contest",
-          "hack": false,
-          "first_seen": "2026-12-11",
-          "is_new": false
-        },
-        {
           "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
           "url": "https://linkareer.com/activity/370190",
           "date": "",
@@ -1912,6 +1898,20 @@
           "is_new": false
         },
         {
+          "title": "목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]",
+          "url": "https://linkareer.com/activity/374975",
+          "date": "",
+          "pinned": false,
+          "author": "(주)스위그",
+          "deadline": "2027-01-10",
+          "source": "linkareer",
+          "id": "94c1487216",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-02",
+          "is_new": true
+        },
+        {
           "title": "제 1회 에임무비 AI 영화 공모전",
           "url": "https://linkareer.com/activity/371727",
           "date": "",
@@ -1984,7 +1984,7 @@
           "date": "",
           "pinned": false,
           "author": "키움증권",
-          "deadline": "2027-01-22",
+          "deadline": "2027-01-23",
           "source": "wevity",
           "id": "4bb140fb9b",
           "category": "contest",
@@ -1998,7 +1998,7 @@
           "date": "",
           "pinned": false,
           "author": "컴투스",
-          "deadline": "2027-02-25",
+          "deadline": "2027-02-26",
           "source": "wevity",
           "id": "37a611a84d",
           "category": "contest",
@@ -2123,7 +2123,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-28",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Open Agentic Web Challenge — Machine Learning/AI, Web, Social Good",
@@ -2179,7 +2179,7 @@
           "category": "contest",
           "hack": true,
           "first_seen": "2026-12-28",
-          "is_new": true
+          "is_new": false
         },
         {
           "title": "Syntax Summit — DevOps, Machine Learning/AI, Robotic Process Automation",
@@ -2280,6 +2280,20 @@
           "is_new": false
         },
         {
+          "title": "unihacks — Beginner Friendly, Education, Social Good",
+          "url": "https://unihacks-youth.devpost.com/",
+          "date": "",
+          "pinned": false,
+          "author": "VidOpt LLC",
+          "deadline": "2027-01-25",
+          "source": "devpost",
+          "id": "a71eefb872",
+          "category": "contest",
+          "hack": true,
+          "first_seen": "2027-01-02",
+          "is_new": true
+        },
+        {
           "title": "HACKRISE'26 — DevOps, Machine Learning/AI, Web",
           "url": "https://hackrise-26.devpost.com/",
           "date": "",
@@ -2364,17 +2378,17 @@
           "is_new": false
         },
         {
-          "title": "evensonarisnord — Communication, Databases",
-          "url": "https://evensonarisnord.devpost.com/",
+          "title": "MACHINE AGE — Machine Learning/AI",
+          "url": "https://machineage.devpost.com/",
           "date": "",
           "pinned": false,
-          "author": "HoustonHacks2026",
-          "deadline": null,
+          "author": "Paramam",
+          "deadline": "2027-03-31",
           "source": "devpost",
-          "id": "7ce2d7dd3c",
+          "id": "7afc22e93a",
           "category": "contest",
           "hack": true,
-          "first_seen": "2027-01-01",
+          "first_seen": "2027-01-02",
           "is_new": true
         }
       ]
